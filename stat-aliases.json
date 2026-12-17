@@ -1,0 +1,20 @@
+{
+  "aliases": [
+    {
+      "text": "#% chance to Daze on Hit",
+      "stat": "implicit.stat_2933846633"
+    },
+    {
+      "text": "+1% to Maximum Cold Resistance per 3 Blue Support Gems Socketed",
+      "stat": "explicit.stat_3481131474"
+    },
+    {
+      "text": "Ambushing Hits inflict Corrupted Blood equal to #% of Damage",
+      "stat": "explicit.stat_2530234429"
+    },
+    {
+      "text": "Ambushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to #% of Damage dealt",
+      "stat": "implicit.stat_435806025"
+    }
+  ]
+}
