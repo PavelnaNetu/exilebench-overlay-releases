@@ -15,6 +15,18 @@
     {
       "text": "Ambushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to #% of Damage dealt",
       "stat": "implicit.stat_435806025"
+    },
+    {
+      "text": "Bonded: Adds # to # Cold damage to Attacks",
+      "stat": "rune.stat_1039491398"
+    },
+    {
+      "text": "Wind Skills which can be boosted by Elemental Ground Surfaces count\nas being boosted by Ignited Ground",
+      "stat": "explicit.stat_2626360934"
+    },
+    {
+      "text": "Wind Skills which can be boosted by Elemental Ground Surfaces have:\n#% chance to count as being boosted by Ignited Ground,\n#% chance to count as being boosted by Shocked Ground,\n#% chance to count as being boosted by Chilled Ground",
+      "stat": "explicit.stat_1555892157"
     }
   ]
 }
