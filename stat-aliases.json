@@ -21,6 +21,10 @@
       "stat": "rune.stat_1039491398"
     },
     {
+      "text": "Lose # Life per enemy killed",
+      "stat": "explicit.stat_3695891184"
+    },
+    {
       "text": "Wind Skills which can be boosted by Elemental Ground Surfaces count\nas being boosted by Ignited Ground",
       "stat": "explicit.stat_2626360934"
     },
