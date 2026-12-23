@@ -5,7 +5,7 @@ A lightweight price-check overlay for <b>Path of Exile 2</b>, in the look of <a 
 <p align="center">
   <a href="https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest"><b>⬇ Download · Stáhnout</b></a>
   &nbsp;·&nbsp; <a href="https://exilebench.com">exilebench.com</a>
-  &nbsp;·&nbsp; <a href="https://discord.gg/GT5SwU5UM">Discord</a>
+  &nbsp;·&nbsp; <a href="https://discord.gg/uBrsaVpeyg">Discord</a>
 </p>
 
 <p align="center"><a href="https://ko-fi.com/H5R323QVLT"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a></p>
@@ -126,12 +126,12 @@ Windows.
 
 ## Problems, questions, support · Problémy, dotazy, podpora
 
-It is a beta. Tell me on [Discord](https://discord.gg/GT5SwU5UM) what went wrong:
+It is a beta. Tell me on [Discord](https://discord.gg/uBrsaVpeyg) what went wrong:
 the version, what you pressed and, for a wrong price, the item text (Ctrl+C in
 the game). If the overlay saves you time (or currency), you can support it on
 [Ko-fi](https://ko-fi.com/H5R323QVLT).
 
-> Je to beta. Napiš mi na [Discord](https://discord.gg/GT5SwU5UM), co se
+> Je to beta. Napiš mi na [Discord](https://discord.gg/uBrsaVpeyg), co se
 > pokazilo: verzi, co jsi stiskl, a u špatné ceny i text předmětu (Ctrl+C ve
 > hře). Jestli ti overlay šetří čas (nebo currency), můžeš ho podpořit na
 > [Ko-fi](https://ko-fi.com/H5R323QVLT).
