@@ -21,8 +21,20 @@
       "stat": "rune.stat_1039491398"
     },
     {
+      "text": "Bonded: Adds # to # Lightning damage to Attacks",
+      "stat": "rune.stat_1817052494"
+    },
+    {
       "text": "Lose # Life per enemy killed",
       "stat": "explicit.stat_3695891184"
+    },
+    {
+      "text": "Lose #% of maximum Life on Kill",
+      "stat": "explicit.stat_2023107756"
+    },
+    {
+      "text": "Lose #% of maximum Mana on Kill",
+      "stat": "explicit.stat_1030153674"
     },
     {
       "text": "Wind Skills which can be boosted by Elemental Ground Surfaces count\nas being boosted by Ignited Ground",
