@@ -1,8 +1,9 @@
-<p align="center"><b>ExileBench Overlay</b><br>
-A lightweight price-check overlay for <b>Path of Exile 2</b>, in the look of <a href="https://exilebench.com">exilebench.com</a>.</p>
+<p align="center"><b>ExileBench Overlay</b> (beta)<br>
+A lightweight price-check overlay for <b>Path of Exile 2</b>, in the look of <a href="https://exilebench.com">exilebench.com</a>.<br>
+<i>Lehký overlay na oceňování předmětů v <b>Path of Exile 2</b>, ve vzhledu <a href="https://exilebench.com">exilebench.com</a>.</i></p>
 
 <p align="center">
-  <a href="https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest"><b>⬇ Download the latest version</b></a>
+  <a href="https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest"><b>⬇ Download · Stáhnout</b></a>
   &nbsp;·&nbsp; <a href="https://exilebench.com">exilebench.com</a>
   &nbsp;·&nbsp; <a href="https://discord.gg/GT5SwU5UM">Discord</a>
 </p>
@@ -12,35 +13,139 @@ A lightweight price-check overlay for <b>Path of Exile 2</b>, in the look of <a 
 Hover an item in the game and press **Ctrl+D**: the overlay shows what it sells
 for on the official trade site, with filters that make sense to a trader.
 It ships no game data and reads the public trade data at runtime, so a game
-patch never needs an app update.
+patch does not need an app update.
 
-## Install
+> Najeď ve hře na předmět a stiskni **Ctrl+D**: overlay ukáže, za kolik se
+> prodává na oficiálním trade webu, s filtry, které dávají smysl obchodníkovi.
+> Nenese v sobě žádná herní data, čte veřejná data trade webu, takže kvůli
+> patchi hry není potřeba nová verze.
+
+## Install · Instalace
 
 1. Open the [latest release](https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest)
    and download `ExileBench-Overlay_<version>_x64-setup.exe`.
-2. Run it. Windows SmartScreen may warn because the installer is not
-   code-signed yet: click **More info → Run anyway**.
-3. It installs for your Windows user only (no admin rights) and starts in the
-   tray. Run Path of Exile 2 in **Windowed** or **Windowed Fullscreen**.
+2. Run it. Windows may show a blue **"Windows protected your PC"** window: the
+   installer is not code-signed, so Windows does not know it yet. Click
+   **More info → Run anyway**. Download it only from this page.
+3. It installs for your Windows user only (no admin rights) and lives in the
+   tray, next to the clock.
+4. Run Path of Exile 2 in **Windowed** or **Windowed Fullscreen**, and not as
+   administrator: Windows would hide the key presses from the overlay.
 
-**Updates:** the app checks for a new version on its own and asks before
-installing it (never in the middle of a map).
+Needs Windows 10 or 11 (64-bit) with Microsoft Edge WebView2. Windows 11 has it;
+the installer downloads it from Microsoft if it is missing.
 
-**Portable:** prefer no installer? Download
-`ExileBench-Overlay_<version>_x64-portable.zip`, unpack it anywhere and run
-`ExileBench Overlay.exe`. The portable copy does not update itself.
+> 1. Otevři [poslední verzi](https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest)
+>    a stáhni `ExileBench-Overlay_<verze>_x64-setup.exe`.
+> 2. Spusť ho. Windows můžou ukázat modré okno **„Systém Windows ochránil váš
+>    počítač“**: instalátor nemá placený podpis, takže ho Windows ještě neznají.
+>    Klikni na **Další informace → Přesto spustit**. Stahuj jen z této stránky.
+> 3. Nainstaluje se jen pro tvého uživatele Windows (bez práv správce) a běží
+>    v oznamovací oblasti vedle hodin.
+> 4. Path of Exile 2 spouštěj v režimu **Windowed** nebo **Windowed Fullscreen**
+>    a ne jako správce: Windows by před overlayem skryly stisky kláves.
+>
+> Potřebuje Windows 10 nebo 11 (64bitové) s Microsoft Edge WebView2. Windows 11
+> ho mají, jinak ho instalátor stáhne od Microsoftu.
 
-Needs Windows 10/11 with Microsoft Edge WebView2 (built into Windows 11; the
-installer adds it on older systems if it is missing).
+## Updates · Aktualizace
 
-## Support
+The app looks for a new version by itself and tells you at the bottom of its
+window and in the tray menu. It installs only when you click, and it refuses a
+file that is not signed with the author's update key.
 
-If the overlay saves you time (or currency), you can support it on
-[Ko-fi](https://ko-fi.com/H5R323QVLT). Questions and bug reports:
-[Discord](https://discord.gg/GT5SwU5UM).
+> Aplikace sama hledá novou verzi a dá ti vědět dole v okně a v nabídce vedle
+> hodin. Nainstaluje ji, až když klikneš, a odmítne soubor, který není
+> podepsaný autorovým klíčem pro aktualizace.
 
-This repository holds only the release files. The source code is private.
+## Portable · Přenosná verze
+
+Download `ExileBench-Overlay_<version>_x64-portable.zip`, unpack it anywhere and
+run `ExileBench Overlay.exe`. It tells you about a new version, but you download
+the new zip yourself.
+
+> Stáhni `ExileBench-Overlay_<verze>_x64-portable.zip`, rozbal ho kamkoli
+> a spusť `ExileBench Overlay.exe`. O nové verzi ti řekne, ale nový zip si
+> stáhneš sám.
+
+## Uninstall · Odinstalace
+
+Windows Settings → Apps → ExileBench Overlay. Tick "Delete the application data"
+to remove your settings as well.
+
+> Nastavení Windows → Aplikace → ExileBench Overlay. Zaškrtni „Delete
+> the application data“, jestli chceš odstranit i svoje nastavení.
+
+## What it reads, stores and sends · Co čte, ukládá a odesílá
+
+There is no account, no login, no usage statistics and no crash reporting.
+
+> Není tu žádný účet, přihlašování, statistiky používání ani hlášení pádů.
+
+| It talks to · Spojuje se s | When · Kdy | What it sends · Co posílá |
+|---|---|---|
+| `www.pathofexile.com` (official trade site · oficiální trade web) | on a price check; at start and twice a day for the list of items and mods<br>*při ocenění; po startu a dvakrát denně kvůli seznamu předmětů a modů* | the search filters and the league<br>*filtry hledání a ligu* |
+| `web.poecdn.com` (the game's image server · server s obrázky hry) | when an icon is shown<br>*když se zobrazí ikona* | nothing but the image address<br>*jen adresu obrázku* |
+| `exilebench.com` | at most once an hour, for Currency Exchange prices<br>*nejvýš jednou za hodinu, ceny z Currency Exchange* | nothing · *nic* |
+| `github.com`, `raw.githubusercontent.com` | update check every 6 hours, small shared lists<br>*kontrola nové verze každých 6 hodin, malé sdílené seznamy* | nothing · *nic* |
+
+Like any website, these servers see your IP address and the name and version of
+the program that asks. The window is drawn by Microsoft Edge WebView2, a part of
+Windows.
+
+- **Keyboard:** it reacts only to the keys you set, and only while the game or
+  the overlay is in front. It does not record what you type.
+- **Clipboard:** Ctrl+D presses Ctrl+C in the game once and reads the copied
+  item. Text that is not an item is ignored.
+- **Game:** it does not read the game's memory or files and does not change them.
+- **On your PC:** settings and watched items are in
+  `%APPDATA%\com.exilebench.overlay`, downloaded trade data in
+  `%LOCALAPPDATA%\com.exilebench.overlay`. Your trade account name, if you
+  enter it to mark your own listings, stays there too.
+- **Diagnostic log:** off. You can switch it on when you report a problem
+  (Settings → App → "Something not working?"). It notes when you pressed the
+  overlay's keys in the game and what the window did, only on your PC, and
+  turns itself off when the app closes.
+
+> Jako každý web vidí tyto servery tvoji IP adresu a název a verzi programu,
+> který se ptá. Okno vykresluje Microsoft Edge WebView2, součást Windows.
+>
+> - **Klávesnice:** reaguje jen na klávesy, které nastavíš, a jen když je
+>   v popředí hra nebo overlay. Nezaznamenává, co píšeš.
+> - **Schránka:** Ctrl+D stiskne ve hře jednou Ctrl+C a přečte zkopírovaný
+>   předmět. Text, který není předmět, ignoruje.
+> - **Hra:** nečte paměť ani soubory hry a nic v nich nemění.
+> - **V tvém počítači:** nastavení a sledované předměty jsou
+>   v `%APPDATA%\com.exilebench.overlay`, stažená data trade webu
+>   v `%LOCALAPPDATA%\com.exilebench.overlay`. Zůstává tam i jméno tvého účtu,
+>   pokud ho zadáš kvůli označení vlastních nabídek.
+> - **Diagnostický log:** je vypnutý. Můžeš ho zapnout, když hlásíš chybu
+>   (Nastavení → Aplikace → „Něco nefunguje?“). Zapisuje, kdy jsi ve hře stiskl
+>   klávesy overlaye a co okno udělalo, jen do tvého počítače, a po zavření
+>   aplikace se sám vypne.
+
+## Problems, questions, support · Problémy, dotazy, podpora
+
+It is a beta. Tell me on [Discord](https://discord.gg/GT5SwU5UM) what went wrong:
+the version, what you pressed and, for a wrong price, the item text (Ctrl+C in
+the game). If the overlay saves you time (or currency), you can support it on
+[Ko-fi](https://ko-fi.com/H5R323QVLT).
+
+> Je to beta. Napiš mi na [Discord](https://discord.gg/GT5SwU5UM), co se
+> pokazilo: verzi, co jsi stiskl, a u špatné ceny i text předmětu (Ctrl+C ve
+> hře). Jestli ti overlay šetří čas (nebo currency), můžeš ho podpořit na
+> [Ko-fi](https://ko-fi.com/H5R323QVLT).
+
+## Licences · Licence
+
+This repository holds only the release files and the shared lists the app
+downloads. The source code is private. The open-source software inside the app
+and its licences: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
+
+> V tomto repozitáři jsou jen soubory k vydání a sdílené seznamy, které si
+> aplikace stahuje. Zdrojový kód je neveřejný. Open-source software použitý
+> v aplikaci a jeho licence: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
 
 ---
 
-Path of Exile is a trademark of Grinding Gear Games. Not affiliated.
+This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
