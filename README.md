@@ -5,7 +5,7 @@ A lightweight price-check overlay for <b>Path of Exile 2</b>, in the look of <a 
 <p align="center">
   <a href="https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest"><b>⬇ Download · Stáhnout</b></a>
   &nbsp;·&nbsp; <a href="https://exilebench.com">exilebench.com</a>
-  &nbsp;·&nbsp; <a href="https://discord.gg/uBrsaVpeyg">Discord</a>
+  &nbsp;·&nbsp; <a href="https://exilebench.com/discord">Discord</a>
 </p>
 
 <p align="center"><a href="https://ko-fi.com/H5R323QVLT"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a></p>
@@ -29,8 +29,9 @@ patch does not need an app update.
    **More info → Run anyway**. Download it only from this page.
 3. It installs for your Windows user only (no admin rights) and lives in the
    tray, next to the clock.
-4. Run Path of Exile 2 in **Windowed** or **Windowed Fullscreen**, and not as
-   administrator: Windows would hide the key presses from the overlay.
+4. Run Path of Exile 2 in **Windowed** or **Windowed Fullscreen** (in Fullscreen
+   the game can minimize when the overlay opens), and not as administrator:
+   Windows would hide the key presses from the overlay.
 
 Needs Windows 10 or 11 (64-bit) with Microsoft Edge WebView2. Windows 11 has it;
 the installer downloads it from Microsoft if it is missing.
@@ -43,6 +44,7 @@ the installer downloads it from Microsoft if it is missing.
 > 3. Nainstaluje se jen pro tvého uživatele Windows (bez práv správce) a běží
 >    v oznamovací oblasti vedle hodin.
 > 4. Path of Exile 2 spouštěj v režimu **Windowed** nebo **Windowed Fullscreen**
+>    (ve Fullscreenu se hra při otevření overlaye může minimalizovat)
 >    a ne jako správce: Windows by před overlayem skryly stisky kláves.
 >
 > Potřebuje Windows 10 nebo 11 (64bitové) s Microsoft Edge WebView2. Windows 11
@@ -126,12 +128,12 @@ Windows.
 
 ## Problems, questions, support · Problémy, dotazy, podpora
 
-It is a beta. Tell me on [Discord](https://discord.gg/uBrsaVpeyg) what went wrong:
+It is a beta. Tell me on [Discord](https://exilebench.com/discord) what went wrong:
 the version, what you pressed and, for a wrong price, the item text (Ctrl+C in
 the game). If the overlay saves you time (or currency), you can support it on
 [Ko-fi](https://ko-fi.com/H5R323QVLT).
 
-> Je to beta. Napiš mi na [Discord](https://discord.gg/uBrsaVpeyg), co se
+> Je to beta. Napiš mi na [Discord](https://exilebench.com/discord), co se
 > pokazilo: verzi, co jsi stiskl, a u špatné ceny i text předmětu (Ctrl+C ve
 > hře). Jestli ti overlay šetří čas (nebo currency), můžeš ho podpořit na
 > [Ko-fi](https://ko-fi.com/H5R323QVLT).
