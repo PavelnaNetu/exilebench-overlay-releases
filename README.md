@@ -16,7 +16,10 @@ It ships no game data and reads the public trade data at runtime, so a game
 patch does not need an app update.
 
 It can also show a price beside each expedition reward ("Runeshape
-Combinations"): set a key in Settings → App and press it with the list open.
+Combinations"): set a key in Settings → App and press it with the list open
+(Windows only for now).
+
+For **Windows** and, new and not yet tried in the real game, for **Linux**.
 
 > Najeď ve hře na předmět a stiskni **Ctrl+D**: overlay ukáže, za kolik se
 > prodává na oficiálním trade webu, s filtry, které dávají smysl obchodníkovi.
@@ -24,9 +27,13 @@ Combinations"): set a key in Settings → App and press it with the list open.
 > patchi hry není potřeba nová verze.
 >
 > Umí i ukázat cenu vedle odměn z expedice („Runeshape Combinations“): nastav si
-> klávesu v Nastavení → Aplikace a stiskni ji, když máš seznam otevřený.
+> klávesu v Nastavení → Aplikace a stiskni ji, když máš seznam otevřený (zatím
+> jen Windows).
+>
+> Pro **Windows** a nově i pro **Linux**, kde ho ve skutečné hře zatím nikdo
+> nezkoušel.
 
-## Install · Instalace
+## Install on Windows · Instalace na Windows
 
 1. Open the [latest release](https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest)
    and download `ExileBench-Overlay_<version>_x64-setup.exe`.
@@ -56,17 +63,59 @@ the installer downloads it from Microsoft if it is missing.
 > Potřebuje Windows 10 nebo 11 (64bitové) s Microsoft Edge WebView2. Windows 11
 > ho mají, jinak ho instalátor stáhne od Microsoftu.
 
+## Install on Linux · Instalace na Linuxu
+
+**New, and not yet tried in the real game**: tested only against a stand-in game
+window on KDE and GNOME (X11 and Wayland) and Openbox. Please tell me on
+[Discord](https://exilebench.com/discord) how it went, also when it works.
+
+1. Download `ExileBench-Overlay_<version>_x86_64.AppImage` from the
+   [latest release](https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest)
+   into a folder of your own, so that it can update itself.
+2. Make it executable (file properties, or `chmod +x <file>`) and start it.
+   If it complains about FUSE: `APPIMAGE_EXTRACT_AND_RUN=1 ./<file>`.
+3. Run Path of Exile 2 through Proton in **Windowed Fullscreen**.
+
+Needs a 64-bit PC, a distribution about as new as Ubuntu 22.04 or newer, and a
+desktop on X11, or on Wayland with the game in Xwayland (the usual way of
+Proton). Not the game mode of Steam Deck. Your desktop may ask whether the
+program may control the keyboard: allow it, that is how it copies the item.
+GNOME shows a tray icon only with an extension; without it, start the program
+again to open its window. About 82 MB, because the part that draws the window
+(WebKitGTK) travels inside. Prices beside expedition rewards are missing.
+
+> **Nové a ve skutečné hře zatím nevyzkoušené**: ověřené jen proti náhradnímu
+> oknu hry na KDE a GNOME (X11 i Wayland) a Openboxu. Napiš mi prosím na
+> [Discord](https://exilebench.com/discord), jak to šlo, i když to funguje.
+>
+> 1. Stáhni `ExileBench-Overlay_<verze>_x86_64.AppImage`
+>    z [poslední verze](https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest)
+>    do vlastní složky, aby se uměl sám aktualizovat.
+> 2. Povol spouštění (vlastnosti souboru, nebo `chmod +x <soubor>`) a spusť ho.
+>    Když si stěžuje na FUSE: `APPIMAGE_EXTRACT_AND_RUN=1 ./<soubor>`.
+> 3. Path of Exile 2 pusť přes Proton ve **Windowed Fullscreen**.
+>
+> Potřebuje 64bitové PC, distribuci zhruba tak novou jako Ubuntu 22.04 nebo
+> novější a plochu na X11, nebo na Waylandu s hrou v Xwayland (tak ji Proton
+> běžně pouští). Ne herní režim Steam Decku. Plocha se může zeptat, jestli smí
+> program ovládat klávesnici: povol to, tak kopíruje předmět. GNOME ukazuje
+> ikonu v liště jen s rozšířením; bez něj spusť program znovu a otevře se jeho
+> okno. Má asi 82 MB, protože si nese i část, která kreslí okno (WebKitGTK).
+> Chybí ceny vedle odměn z expedice.
+
 ## Updates · Aktualizace
 
 The app looks for a new version by itself and tells you at the bottom of its
 window and in the tray menu. It installs only when you click, and it refuses a
-file that is not signed with the author's update key.
+file that is not signed with the author's update key. The Linux AppImage
+replaces its own file, which keeps its name.
 
 > Aplikace sama hledá novou verzi a dá ti vědět dole v okně a v nabídce vedle
 > hodin. Nainstaluje ji, až když klikneš, a odmítne soubor, který není
-> podepsaný autorovým klíčem pro aktualizace.
+> podepsaný autorovým klíčem pro aktualizace. Linuxový AppImage přepíše svůj
+> vlastní soubor, jméno mu zůstane.
 
-## Portable · Přenosná verze
+## Portable (Windows) · Přenosná verze (Windows)
 
 Download `ExileBench-Overlay_<version>_x64-portable.zip`, unpack it anywhere and
 run `ExileBench Overlay.exe`. It tells you about a new version, but you download
@@ -81,8 +130,14 @@ the new zip yourself.
 Windows Settings → Apps → ExileBench Overlay. Tick "Delete the application data"
 to remove your settings as well.
 
+Linux: delete the AppImage and the folders `com.exilebench.overlay` in
+`~/.config`, `~/.cache` and `~/.local/share`.
+
 > Nastavení Windows → Aplikace → ExileBench Overlay. Zaškrtni „Delete
 > the application data“, jestli chceš odstranit i svoje nastavení.
+>
+> Linux: smaž AppImage a složky `com.exilebench.overlay` v `~/.config`,
+> `~/.cache` a `~/.local/share`.
 
 ## What it reads, stores and sends · Co čte, ukládá a odesílá
 
@@ -99,7 +154,7 @@ There is no account, no login, no usage statistics and no crash reporting.
 
 Like any website, these servers see your IP address and the name and version of
 the program that asks. The window is drawn by Microsoft Edge WebView2, a part of
-Windows.
+Windows, or on Linux by WebKitGTK inside the AppImage.
 
 - **Keyboard:** it reacts only to the keys you set, and only while the game or
   the overlay is in front. It does not record what you type.
@@ -116,14 +171,16 @@ Windows.
 - **On your PC:** settings and watched items are in
   `%APPDATA%\com.exilebench.overlay`, downloaded trade data in
   `%LOCALAPPDATA%\com.exilebench.overlay`. Your trade account name, if you
-  enter it to mark your own listings, stays there too.
+  enter it to mark your own listings, stays there too. On Linux the folders are
+  in `~/.config`, `~/.cache` and `~/.local/share`.
 - **Diagnostic log:** off. You can switch it on when you report a problem
   (Settings → App → "Something not working?"). It notes when you pressed the
   overlay's keys in the game and what the window did, only on your PC, and
   turns itself off when the app closes.
 
 > Jako každý web vidí tyto servery tvoji IP adresu a název a verzi programu,
-> který se ptá. Okno vykresluje Microsoft Edge WebView2, součást Windows.
+> který se ptá. Okno vykresluje Microsoft Edge WebView2, součást Windows, na
+> Linuxu WebKitGTK uvnitř AppImage.
 >
 > - **Klávesnice:** reaguje jen na klávesy, které nastavíš, a jen když je
 >   v popředí hra nebo overlay. Nezaznamenává, co píšeš.
@@ -139,7 +196,8 @@ Windows.
 > - **V tvém počítači:** nastavení a sledované předměty jsou
 >   v `%APPDATA%\com.exilebench.overlay`, stažená data trade webu
 >   v `%LOCALAPPDATA%\com.exilebench.overlay`. Zůstává tam i jméno tvého účtu,
->   pokud ho zadáš kvůli označení vlastních nabídek.
+>   pokud ho zadáš kvůli označení vlastních nabídek. Na Linuxu jsou ty složky
+>   v `~/.config`, `~/.cache` a `~/.local/share`.
 > - **Diagnostický log:** je vypnutý. Můžeš ho zapnout, když hlásíš chybu
 >   (Nastavení → Aplikace → „Něco nefunguje?“). Zapisuje, kdy jsi ve hře stiskl
 >   klávesy overlaye a co okno udělalo, jen do tvého počítače, a po zavření
@@ -161,11 +219,15 @@ the game). If the overlay saves you time (or currency), you can support it on
 
 This repository holds only the release files and the shared lists the app
 downloads. The source code is private. The open-source software inside the app
-and its licences: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
+and its licences: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt). The
+system libraries inside the Linux AppImage: [LINUX-LIBRARIES.txt](LINUX-LIBRARIES.txt);
+their source code is a file beside the AppImage in every release.
 
 > V tomto repozitáři jsou jen soubory k vydání a sdílené seznamy, které si
 > aplikace stahuje. Zdrojový kód je neveřejný. Open-source software použitý
 > v aplikaci a jeho licence: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
+> Systémové knihovny uvnitř linuxového AppImage: [LINUX-LIBRARIES.txt](LINUX-LIBRARIES.txt);
+> jejich zdrojové kódy jsou v každém vydání jako soubor vedle AppImage.
 
 ---
 
