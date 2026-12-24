@@ -84,6 +84,18 @@ GNOME shows a tray icon only with an extension; without it, start the program
 again to open its window. About 82 MB, because the part that draws the window
 (WebKitGTK) travels inside. Prices beside expedition rewards are missing.
 
+What helps in a report: your distribution, desktop (KDE, GNOME…), X11 or Wayland, and
+
+- does the small banner "ExileBench Overlay is running" show at the top when you
+  come to the game? If not, run `xprop WM_CLASS`, click the game and send the line;
+- does the window open over the game on Ctrl+D, and does the game have the
+  keyboard again after Esc? Any key stuck, any step by itself?
+- does the system ask again next time for the permission to control the keyboard?
+- do the keys for chat commands and stash search type the right text?
+
+For an error: Settings → App → "Something not working?" → turn on "Log for a bug
+report", repeat it and send `~/.cache/com.exilebench.overlay/hotkey.log`.
+
 > **Nové a ve skutečné hře zatím nevyzkoušené**: ověřené jen proti náhradnímu
 > oknu hry na KDE a GNOME (X11 i Wayland) a Openboxu. Napiš mi prosím na
 > [Discord](https://exilebench.com/discord), jak to šlo, i když to funguje.
@@ -102,6 +114,19 @@ again to open its window. About 82 MB, because the part that draws the window
 > ikonu v liště jen s rozšířením; bez něj spusť program znovu a otevře se jeho
 > okno. Má asi 82 MB, protože si nese i část, která kreslí okno (WebKitGTK).
 > Chybí ceny vedle odměn z expedice.
+>
+> Co v hlášení pomůže: distribuce, plocha (KDE, GNOME…), X11 nebo Wayland a
+>
+> - ukáže se nahoře malý banner „ExileBench Overlay is running“ (česky „běží“),
+>   když přejdeš do hry? Jestli ne, spusť `xprop WM_CLASS`, klikni na hru
+>   a pošli ten řádek;
+> - otevře se okno po Ctrl+D nad hrou a má hra po Esc zase klávesnici? Nezasekla
+>   se klávesa, neudělala postava krok sama?
+> - ptá se systém příště znovu na povolení ovládat klávesnici?
+> - píšou klávesy pro chatové příkazy a hledání ve stashi správný text?
+>
+> Při chybě: Nastavení → Aplikace → „Něco nefunguje?“ → zapni „Log pro nahlášení
+> chyby“, zopakuj ji a pošli `~/.cache/com.exilebench.overlay/hotkey.log`.
 
 ## Updates · Aktualizace
 
