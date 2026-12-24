@@ -16,8 +16,8 @@ It ships no game data and reads the public trade data at runtime, so a game
 patch does not need an app update.
 
 It can also show a price beside each expedition reward ("Runeshape
-Combinations"): set a key in Settings → App and press it with the list open
-(Windows only for now).
+Combinations"): set a key or a controller button in Settings → App and press it
+with the list open (Windows only for now).
 
 For **Windows** and, new and not yet tried in the real game, for **Linux**.
 
@@ -27,8 +27,8 @@ For **Windows** and, new and not yet tried in the real game, for **Linux**.
 > patchi hry není potřeba nová verze.
 >
 > Umí i ukázat cenu vedle odměn z expedice („Runeshape Combinations“): nastav si
-> klávesu v Nastavení → Aplikace a stiskni ji, když máš seznam otevřený (zatím
-> jen Windows).
+> klávesu nebo tlačítko na ovladači v Nastavení → Aplikace a stiskni ho, když
+> máš seznam otevřený (zatím jen Windows).
 >
 > Pro **Windows** a nově i pro **Linux**, kde ho ve skutečné hře zatím nikdo
 > nezkoušel.
@@ -161,8 +161,10 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
   the overlay is in front. It does not record what you type.
 - **Clipboard:** Ctrl+D presses Ctrl+C in the game once and reads the copied
   item. Text that is not an item is ignored.
-- **Screen:** only if you set a key for expedition reward prices (off by
-  default). Each press takes one picture of the left side of the game, reads
+- **Controller:** only if you set a button for the reward prices. Then it
+  notices that button while the game or the overlay is in front.
+- **Screen:** only if you set a key or a controller button for expedition
+  reward prices (off by default). Each press takes one picture of the left side of the game, reads
   the rewards from it on your PC and throws it away. It is never saved or sent.
   While the prices are shown (15 seconds at most) it notices clicks, keys and
   controller input, only to hide them again; none of it is recorded.
@@ -174,9 +176,11 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
   `%LOCALAPPDATA%\com.exilebench.overlay`. Your trade account name, if you
   enter it to mark your own listings, stays there too. On Linux the folders are
   in `~/.config`, `~/.cache` and `~/.local/share`.
-- **Diagnostic log:** off. You can switch it on when you report a problem
+- **Log for a bug report:** off. You can switch it on when you report a problem
   (Settings → App → "Something not working?"). It notes when you pressed the
-  overlay's keys in the game and what the window did, only on your PC, and
+  overlay's keys in the game, what the window did and why it closed: the name
+  of the program that took its place (never a window title), whether the mouse
+  was over the window and whether a button was held. Only on your PC, and it
   turns itself off when the app closes.
 
 > Jako každý web vidí tyto servery tvoji IP adresu a název a verzi programu,
@@ -187,8 +191,10 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 >   v popředí hra nebo overlay. Nezaznamenává, co píšeš.
 > - **Schránka:** Ctrl+D stiskne ve hře jednou Ctrl+C a přečte zkopírovaný
 >   předmět. Text, který není předmět, ignoruje.
-> - **Obrazovka:** jen když si nastavíš klávesu pro ceny odměn z expedice (bez
->   ní je funkce vypnutá). Každý stisk vyfotí jednou levou část hry, na tvém
+> - **Ovladač:** jen když si nastavíš tlačítko pro ceny odměn. Pak si všímá
+>   toho tlačítka, dokud je v popředí hra nebo overlay.
+> - **Obrazovka:** jen když si nastavíš klávesu nebo tlačítko na ovladači pro
+>   ceny odměn z expedice (jinak je funkce vypnutá). Každý stisk vyfotí jednou levou část hry, na tvém
 >   počítači z ní přečte odměny a obrázek zahodí. Nikdy se neukládá ani neposílá.
 >   Dokud ceny svítí (nejvýš 15 vteřin), všímá si kliknutí, kláves a ovladače,
 >   jen aby je zase schoval; nic z toho se nezaznamenává.
@@ -199,10 +205,12 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 >   v `%LOCALAPPDATA%\com.exilebench.overlay`. Zůstává tam i jméno tvého účtu,
 >   pokud ho zadáš kvůli označení vlastních nabídek. Na Linuxu jsou ty složky
 >   v `~/.config`, `~/.cache` a `~/.local/share`.
-> - **Diagnostický log:** je vypnutý. Můžeš ho zapnout, když hlásíš chybu
+> - **Log pro nahlášení chyby:** je vypnutý. Můžeš ho zapnout, když hlásíš chybu
 >   (Nastavení → Aplikace → „Něco nefunguje?“). Zapisuje, kdy jsi ve hře stiskl
->   klávesy overlaye a co okno udělalo, jen do tvého počítače, a po zavření
->   aplikace se sám vypne.
+>   klávesy overlaye, co okno udělalo a proč se zavřelo: název programu, který
+>   se dostal před něj (nikdy titulek okna), jestli byla myš nad oknem a jestli
+>   bylo stisknuté tlačítko. Jen do tvého počítače a po zavření aplikace se
+>   sám vypne.
 
 ## Problems, questions, support · Problémy, dotazy, podpora
 
