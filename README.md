@@ -133,8 +133,9 @@ to remove your settings as well.
 Linux: delete the AppImage and the folders `com.exilebench.overlay` in
 `~/.config`, `~/.cache` and `~/.local/share`.
 
-> Nastavení Windows → Aplikace → ExileBench Overlay. Zaškrtni „Delete
-> the application data“, jestli chceš odstranit i svoje nastavení.
+> Nastavení Windows → Aplikace → ExileBench Overlay. Zaškrtni „Smazat data
+> aplikace“ (v anglických Windows „Delete the application data“), jestli chceš
+> odstranit i svoje nastavení.
 >
 > Linux: smaž AppImage a složky `com.exilebench.overlay` v `~/.config`,
 > `~/.cache` a `~/.local/share`.
