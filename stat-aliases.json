@@ -9,6 +9,10 @@
       "stat": "explicit.stat_3481131474"
     },
     {
+      "text": "+1% to Maximum Lightning Resistance per 3 Green Support Gems Socketed",
+      "stat": "explicit.stat_4155166839"
+    },
+    {
       "text": "Ambushing Hits inflict Corrupted Blood equal to #% of Damage",
       "stat": "explicit.stat_2530234429"
     },
@@ -35,6 +39,10 @@
     {
       "text": "Lose #% of maximum Mana on Kill",
       "stat": "explicit.stat_1030153674"
+    },
+    {
+      "text": "Physical Damage of Enemies Hitting you is Unlucky",
+      "stat": "explicit.stat_2424163939"
     },
     {
       "text": "Wind Skills which can be boosted by Elemental Ground Surfaces count\nas being boosted by Ignited Ground",
