@@ -1,6 +1,6 @@
 {
 "version": 1,
-"patch": "1.0.0.5.3",
+"patch": "1.0.1.2.2",
 "defenceRune": {"name":"Greater Iron Rune","pct":18},
 "jewelSocket": ["Cadigan's Epiphany"],
 "bound": [

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"patch": "1.0.0.5.3",
+"patch": "1.0.1.2.2",
 "classes": {
 "All Equipment": ["Body Armours","Boots","Bows","Bucklers","Claws","Crest Shields","Crossbows","Daggers","Flails","Foci","Gloves","Helmets","One Hand Axes","One Hand Maces","One Hand Swords","Quarterstaves","Sceptres","Spears","Staves","Talismans","Targes","Tower Shields","Traps","Two Hand Axes","Two Hand Maces","Two Hand Swords","Wands"],
 "Armour": ["Body Armours","Boots","Bucklers","Crest Shields","Foci","Gloves","Helmets","Targes","Tower Shields"],
@@ -64,6 +64,7 @@
 "Atziri's Soul Core of Devotion": {"Helmets":["Corrupting will always result in change","1% increased Spirit for each Corrupted Item Equipped"]},
 "Atziri's Soul Core of Inoculation": {"Boots":["Corrupting will always result in change","+2% to Chaos Resistance for each Corrupted Item Equipped"]},
 "Atziri's Soul Core of Vitality": {"Body Armours":["Corrupting will always result in change","1% increased Maximum Life for each Corrupted Item Equipped"]},
+"Bat Idol": {"Boots":["Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage","Bonded: Regenerate 2% of maximum Life per second while Sprinting"],"Sceptres":["Minions Leech 8% of Physical Attack Damage as Life","Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech 25% of that much Life"]},
 "Bear Idol": {"Helmets":["10% increased Area of Effect","Bonded: 12% increased Reservation Efficiency of Companion Skills"],"Sceptres":["Allies in your Presence deal 12 to 18 added Attack Physical Damage","Bonded: 40% increased Attack Damage while Shapeshifted"]},
 "Betrayal of Aldur": {"Weapon":["Transforms all Fire, Cold and Lightning modifiers on the item into equivalent Chaos modifiers","Bonded: 25% increased Chaos Damage"]},
 "Boar Idol": {"Gloves":["Gain 1 Rage on Melee Hit","Bonded: 25% increased Warcry Cooldown Recovery Rate"],"Sceptres":["Allies in your Presence Regenerate 0.5% of your Maximum Life per second","Bonded: 25% increased Life Regeneration rate while Shapeshifted"]},
