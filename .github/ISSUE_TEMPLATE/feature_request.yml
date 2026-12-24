@@ -1,0 +1,22 @@
+name: Idea · Nápad
+description: Something the overlay could do or do better. · Co by overlay mohl umět nebo dělat líp.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Czech. Please look first whether the idea is [already here](https://github.com/PavelnaNetu/exilebench-overlay-releases/issues?q=is%3Aissue) and add 👍 to it. Not every idea gets built: the overlay should stay lightweight.
+
+        > Piš anglicky nebo česky. Nejdřív se prosím podívej, jestli tu nápad [už není](https://github.com/PavelnaNetu/exilebench-overlay-releases/issues?q=is%3Aissue), a dej mu 👍. Ne každý nápad se postaví: overlay má zůstat lehký.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is missing or gets in your way · Co ti chybí nebo vadí
+      description: When in the game you run into it. · Kdy na to ve hře narazíš.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How it could work · Jak by to mohlo fungovat
+      description: A picture or an example from another tool helps. · Pomůže obrázek nebo příklad z jiného nástroje.

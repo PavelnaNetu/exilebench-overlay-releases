@@ -1,0 +1,67 @@
+name: Bug or wrong price · Chyba nebo špatná cena
+description: Something does not work, or the price does not make sense. · Něco nefunguje nebo cena nedává smysl.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Write in English or Czech. Please look first whether the bug is [already reported](https://github.com/PavelnaNetu/exilebench-overlay-releases/issues?q=is%3Aissue) and whether it still happens in the [latest version](https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest).
+        **Everything here is public**, pictures and files too: leave out anything personal.
+
+        > Díky za nahlášení. Piš anglicky nebo česky. Nejdřív se prosím podívej, jestli už chyba není [nahlášená](https://github.com/PavelnaNetu/exilebench-overlay-releases/issues?q=is%3Aissue) a jestli se děje i v [poslední verzi](https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest).
+        > **Všechno je tu veřejné**, i obrázky a soubory: nedávej sem nic osobního.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened · Co se stalo
+      description: What you did or pressed, what the overlay did, and what you expected. A screenshot helps. · Co jsi udělal nebo stiskl, co udělal overlay a co jsi čekal. Pomůže screenshot.
+    validations:
+      required: true
+  - type: textarea
+    id: item
+    attributes:
+      label: Item text · Text předmětu
+      description: "For a wrong price or a wrongly read item: hover it in the game, press Ctrl+C and paste here. · U špatné ceny nebo špatně přečteného předmětu: najeď na něj ve hře, stiskni Ctrl+C a vlož sem."
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Overlay version · Verze overlaye
+      description: "Settings → App → About · Nastavení → Aplikace → O aplikaci"
+      placeholder: "0.1.5"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System · Systém
+      options:
+        - Windows 11
+        - Windows 10
+        - Linux
+    validations:
+      required: true
+  - type: dropdown
+    id: display
+    attributes:
+      label: Display mode of the game · Režim obrazu ve hře
+      options:
+        - Windowed Fullscreen
+        - Windowed
+        - Fullscreen
+        - I don't know · Nevím
+  - type: input
+    id: linux
+    attributes:
+      label: Linux only · Jen Linux
+      description: Distribution, desktop, X11 or Wayland. · Distribuce, plocha, X11 nebo Wayland.
+      placeholder: "Fedora 43, KDE, Wayland"
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Only when the window does not open, vanishes, or a key does nothing. Settings → App → "Something not working?" → turn on "Log for a bug report", repeat the bug and drag the file `hotkey.log` here. It holds no items and no typed text.
+        Jen když se okno neotevře, samo zmizí nebo klávesa nic nedělá. Nastavení → Aplikace → „Něco nefunguje?“ → zapni „Log pro nahlášení chyby“, zopakuj chybu a přetáhni sem soubor `hotkey.log`. Nejsou v něm předměty ani napsaný text.
+
+        Windows: `%LOCALAPPDATA%\com.exilebench.overlay` · Linux: `~/.cache/com.exilebench.overlay`

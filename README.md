@@ -6,6 +6,7 @@ A lightweight price-check overlay for <b>Path of Exile 2</b>, in the look of <a 
   <a href="https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest"><b>⬇ Download · Stáhnout</b></a>
   &nbsp;·&nbsp; <a href="https://exilebench.com">exilebench.com</a>
   &nbsp;·&nbsp; <a href="https://exilebench.com/discord">Discord</a>
+  &nbsp;·&nbsp; <a href="https://github.com/PavelnaNetu/exilebench-overlay-releases/issues/new/choose">Report a bug · Nahlásit chybu</a>
 </p>
 
 <p align="center"><a href="https://ko-fi.com/H5R323QVLT"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a></p>
@@ -239,14 +240,19 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 
 ## Problems, questions, support · Problémy, dotazy, podpora
 
-It is a beta. Tell me on [Discord](https://exilebench.com/discord) what went wrong:
-the version, what you pressed and, for a wrong price, the item text (Ctrl+C in
-the game). If the overlay saves you time (or currency), you can support it on
+It is a beta. Report a bug or an idea in
+[Issues](https://github.com/PavelnaNetu/exilebench-overlay-releases/issues/new/choose)
+(needs a GitHub account; a short form asks for what helps) or on
+[Discord](https://exilebench.com/discord): the version, what you pressed and, for
+a wrong price, the item text (Ctrl+C in the game). Questions belong on Discord.
+If the overlay saves you time (or currency), you can support it on
 [Ko-fi](https://ko-fi.com/H5R323QVLT).
 
-> Je to beta. Napiš mi na [Discord](https://exilebench.com/discord), co se
-> pokazilo: verzi, co jsi stiskl, a u špatné ceny i text předmětu (Ctrl+C ve
-> hře). Jestli ti overlay šetří čas (nebo currency), můžeš ho podpořit na
+> Je to beta. Chybu nebo nápad napiš do
+> [Issues](https://github.com/PavelnaNetu/exilebench-overlay-releases/issues/new/choose)
+> (potřebuješ účet na GitHubu, krátký formulář se zeptá na to, co pomůže), nebo na
+> [Discord](https://exilebench.com/discord): verzi, co jsi stiskl, a u špatné ceny
+> i text předmětu (Ctrl+C ve hře). Dotazy patří na Discord. Jestli ti overlay šetří čas (nebo currency), můžeš ho podpořit na
 > [Ko-fi](https://ko-fi.com/H5R323QVLT).
 
 ## Licences · Licence
