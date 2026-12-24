@@ -15,10 +15,16 @@ for on the official trade site, with filters that make sense to a trader.
 It ships no game data and reads the public trade data at runtime, so a game
 patch does not need an app update.
 
+It can also show a price beside each expedition reward ("Runeshape
+Combinations"): set a key in Settings → App and press it with the list open.
+
 > Najeď ve hře na předmět a stiskni **Ctrl+D**: overlay ukáže, za kolik se
 > prodává na oficiálním trade webu, s filtry, které dávají smysl obchodníkovi.
 > Nenese v sobě žádná herní data, čte veřejná data trade webu, takže kvůli
 > patchi hry není potřeba nová verze.
+>
+> Umí i ukázat cenu vedle odměn z expedice („Runeshape Combinations“): nastav si
+> klávesu v Nastavení → Aplikace a stiskni ji, když máš seznam otevřený.
 
 ## Install · Instalace
 
@@ -99,7 +105,14 @@ Windows.
   the overlay is in front. It does not record what you type.
 - **Clipboard:** Ctrl+D presses Ctrl+C in the game once and reads the copied
   item. Text that is not an item is ignored.
-- **Game:** it does not read the game's memory or files and does not change them.
+- **Screen:** only if you set a key for expedition reward prices (off by
+  default). Each press takes one picture of the left side of the game, reads
+  the rewards from it on your PC and throws it away. It is never saved or sent.
+  While the prices are shown (15 seconds at most) it notices clicks, keys and
+  controller input, only to hide them again; none of it is recorded.
+- **Game:** it does not read the game's memory and changes nothing in the game.
+  From its files it reads only the graphics settings, to tell you when the game
+  is set to Fullscreen.
 - **On your PC:** settings and watched items are in
   `%APPDATA%\com.exilebench.overlay`, downloaded trade data in
   `%LOCALAPPDATA%\com.exilebench.overlay`. Your trade account name, if you
@@ -116,7 +129,13 @@ Windows.
 >   v popředí hra nebo overlay. Nezaznamenává, co píšeš.
 > - **Schránka:** Ctrl+D stiskne ve hře jednou Ctrl+C a přečte zkopírovaný
 >   předmět. Text, který není předmět, ignoruje.
-> - **Hra:** nečte paměť ani soubory hry a nic v nich nemění.
+> - **Obrazovka:** jen když si nastavíš klávesu pro ceny odměn z expedice (bez
+>   ní je funkce vypnutá). Každý stisk vyfotí jednou levou část hry, na tvém
+>   počítači z ní přečte odměny a obrázek zahodí. Nikdy se neukládá ani neposílá.
+>   Dokud ceny svítí (nejvýš 15 vteřin), všímá si kliknutí, kláves a ovladače,
+>   jen aby je zase schoval; nic z toho se nezaznamenává.
+> - **Hra:** nečte paměť hry a nic ve hře nemění. Z jejích souborů čte jen
+>   nastavení grafiky, aby tě upozornil, když je hra nastavená na Fullscreen.
 > - **V tvém počítači:** nastavení a sledované předměty jsou
 >   v `%APPDATA%\com.exilebench.overlay`, stažená data trade webu
 >   v `%LOCALAPPDATA%\com.exilebench.overlay`. Zůstává tam i jméno tvého účtu,
