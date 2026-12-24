@@ -5,6 +5,10 @@
       "stat": "implicit.stat_2933846633"
     },
     {
+      "text": "#% of your current Energy Shield is added to your Armour for\ndetermining your Physical Damage Reduction from Armour",
+      "stat": "explicit.stat_3322550838"
+    },
+    {
       "text": "+1% to Maximum Cold Resistance per 3 Blue Support Gems Socketed",
       "stat": "explicit.stat_3481131474"
     },
@@ -29,6 +33,22 @@
       "stat": "rune.stat_1817052494"
     },
     {
+      "text": "Critical Hits with this weapon inflicts Corrupted Blood on\nHit equal to #% of Damage Dealt",
+      "stat": "crafted.stat_3731939127"
+    },
+    {
+      "text": "Cursed Enemies killed by you, or by Allies in your Presence, have a #% chance to explode, dealing a quarter of their maximum Life as Chaos damage",
+      "stat": "explicit.stat_939568070"
+    },
+    {
+      "text": "Empowered Spells inflict Corrupted Blood on\nHit equal to #% of Damage Dealt",
+      "stat": "crafted.stat_1027907703"
+    },
+    {
+      "text": "Freezes targets with Opening Blows",
+      "stat": "explicit.stat_4029077262"
+    },
+    {
       "text": "Lose # Life per enemy killed",
       "stat": "explicit.stat_3695891184"
     },
@@ -43,6 +63,10 @@
     {
       "text": "Physical Damage of Enemies Hitting you is Unlucky",
       "stat": "explicit.stat_2424163939"
+    },
+    {
+      "text": "Requires no charge to use",
+      "stat": "explicit.stat_239702896"
     },
     {
       "text": "Wind Skills which can be boosted by Elemental Ground Surfaces count\nas being boosted by Ignited Ground",
