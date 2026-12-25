@@ -1,20 +1,64 @@
 {
   "aliases": [
     {
+      "text": "#% chance for Attack Hits to apply Incision",
+      "stat": "desecrated.stat_300723956"
+    },
+    {
+      "text": "#% chance for Attack Hits to apply Incision",
+      "stat": "explicit.stat_300723956"
+    },
+    {
+      "text": "#% chance for Attack Hits to apply Incision",
+      "stat": "fractured.stat_300723956"
+    },
+    {
+      "text": "#% chance to Daze on Hit",
+      "stat": "desecrated.stat_3146310524"
+    },
+    {
+      "text": "#% chance to Daze on Hit",
+      "stat": "explicit.stat_3146310524"
+    },
+    {
+      "text": "#% chance to Daze on Hit",
+      "stat": "fractured.stat_3146310524"
+    },
+    {
       "text": "#% chance to Daze on Hit",
       "stat": "implicit.stat_2933846633"
+    },
+    {
+      "text": "#% chance to grant Volatility on Critical Hit",
+      "stat": "explicit.stat_2931872063"
+    },
+    {
+      "text": "#% more Immobilisation buildup",
+      "stat": "explicit.stat_266106022"
     },
     {
       "text": "#% of your current Energy Shield is added to your Armour for\ndetermining your Physical Damage Reduction from Armour",
       "stat": "explicit.stat_3322550838"
     },
     {
+      "text": "#% to amount of Damage Prevented by Deflection",
+      "stat": "explicit.stat_3552135623"
+    },
+    {
       "text": "+1% to Maximum Cold Resistance per 3 Blue Support Gems Socketed",
       "stat": "explicit.stat_3481131474"
     },
     {
+      "text": "+1% to Maximum Fire Resistance per 3 Red Support Gems Socketed",
+      "stat": "explicit.stat_3810671395"
+    },
+    {
       "text": "+1% to Maximum Lightning Resistance per 3 Green Support Gems Socketed",
       "stat": "explicit.stat_4155166839"
+    },
+    {
+      "text": "Abyss Pits in Area always have Rewards",
+      "stat": "desecrated.stat_4256531808"
     },
     {
       "text": "Ambushing Hits inflict Corrupted Blood equal to #% of Damage",
@@ -41,24 +85,32 @@
       "stat": "explicit.stat_939568070"
     },
     {
+      "text": "Eat a Soul when you Hit a Unique Enemy, no more than once every # seconds",
+      "stat": "explicit.stat_2103621252"
+    },
+    {
       "text": "Empowered Spells inflict Corrupted Blood on\nHit equal to #% of Damage Dealt",
       "stat": "crafted.stat_1027907703"
+    },
+    {
+      "text": "Every # seconds, gain a Verisium Infusion",
+      "stat": "implicit.stat_3326854490"
     },
     {
       "text": "Freezes targets with Opening Blows",
       "stat": "explicit.stat_4029077262"
     },
     {
-      "text": "Lose # Life per enemy killed",
-      "stat": "explicit.stat_3695891184"
+      "text": "Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by #%",
+      "stat": "explicit.stat_533542952"
     },
     {
-      "text": "Lose #% of maximum Life on Kill",
-      "stat": "explicit.stat_2023107756"
+      "text": "Lightning Damage of Enemies Hitting you is Unlucky",
+      "stat": "explicit.stat_4224965099"
     },
     {
-      "text": "Lose #% of maximum Mana on Kill",
-      "stat": "explicit.stat_1030153674"
+      "text": "Lightning Damage of Enemies Hitting you is Unlucky during effect",
+      "stat": "explicit.stat_3246948616"
     },
     {
       "text": "Physical Damage of Enemies Hitting you is Unlucky",
@@ -69,12 +121,28 @@
       "stat": "explicit.stat_239702896"
     },
     {
+      "text": "The next # Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted",
+      "stat": "explicit.stat_2079437353"
+    },
+    {
+      "text": "When you Reload, triggers Gemini Surge to alternately\ngain # Cold Surges or # Fire Surges",
+      "stat": "explicit.stat_331648983"
+    },
+    {
       "text": "Wind Skills which can be boosted by Elemental Ground Surfaces count\nas being boosted by Ignited Ground",
+      "stat": "explicit.stat_2626360934"
+    },
+    {
+      "text": "Wind Skills which can be boosted by Elemental Ground Surfaces count\nas being boosted by Shocked Ground",
       "stat": "explicit.stat_2626360934"
     },
     {
       "text": "Wind Skills which can be boosted by Elemental Ground Surfaces have:\n#% chance to count as being boosted by Ignited Ground,\n#% chance to count as being boosted by Shocked Ground,\n#% chance to count as being boosted by Chilled Ground",
       "stat": "explicit.stat_1555892157"
+    },
+    {
+      "text": "You can Socket # additional copies of each Lineage Support Gem, in different Skills",
+      "stat": "explicit.stat_664024640"
     }
   ]
 }
