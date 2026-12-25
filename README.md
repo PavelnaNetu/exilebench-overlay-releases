@@ -45,7 +45,8 @@ For **Windows** and, new and not yet tried in the real game, for **Linux**.
    tray, next to the clock.
 4. Run Path of Exile 2 in **Windowed** or **Windowed Fullscreen** (in Fullscreen
    the game can minimize when the overlay opens), and not as administrator:
-   Windows would hide the key presses from the overlay.
+   Windows would hide the key presses from the overlay. The app warns you about
+   both.
 
 Needs Windows 10 or 11 (64-bit) with Microsoft Edge WebView2. Windows 11 has it;
 the installer downloads it from Microsoft if it is missing.
@@ -59,7 +60,8 @@ the installer downloads it from Microsoft if it is missing.
 >    v oznamovací oblasti vedle hodin.
 > 4. Path of Exile 2 spouštěj v režimu **Windowed** nebo **Windowed Fullscreen**
 >    (ve Fullscreenu se hra při otevření overlaye může minimalizovat)
->    a ne jako správce: Windows by před overlayem skryly stisky kláves.
+>    a ne jako správce: Windows by před overlayem skryly stisky kláves. Na obojí
+>    tě aplikace upozorní.
 >
 > Potřebuje Windows 10 nebo 11 (64bitové) s Microsoft Edge WebView2. Windows 11
 > ho mají, jinak ho instalátor stáhne od Microsoftu.
@@ -196,7 +198,8 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
   controller input, only to hide them again; none of it is recorded.
 - **Game:** it does not read the game's memory and changes nothing in the game.
   From its files it reads only the graphics settings, to tell you when the game
-  is set to Fullscreen.
+  is set to Fullscreen, and it asks Windows whether the game runs as
+  administrator.
 - **On your PC:** settings and watched items are in
   `%APPDATA%\com.exilebench.overlay`, downloaded trade data in
   `%LOCALAPPDATA%\com.exilebench.overlay`. Your trade account name, if you
@@ -225,7 +228,8 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 >   Dokud ceny svítí (nejvýš 15 vteřin), všímá si kliknutí, kláves a ovladače,
 >   jen aby je zase schoval; nic z toho se nezaznamenává.
 > - **Hra:** nečte paměť hry a nic ve hře nemění. Z jejích souborů čte jen
->   nastavení grafiky, aby tě upozornil, když je hra nastavená na Fullscreen.
+>   nastavení grafiky, aby tě upozornil, když je hra nastavená na Fullscreen,
+>   a Windows se zeptá, jestli hra neběží jako správce.
 > - **V tvém počítači:** nastavení a sledované předměty jsou
 >   v `%APPDATA%\com.exilebench.overlay`, stažená data trade webu
 >   v `%LOCALAPPDATA%\com.exilebench.overlay`. Zůstává tam i jméno tvého účtu,
