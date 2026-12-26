@@ -97,7 +97,8 @@ What helps in a report: your distribution, desktop (KDE, GNOME…), X11 or Wayla
 - do the keys for chat commands and stash search type the right text?
 
 For an error: Settings → App → "Something not working?" → turn on "Log for a bug
-report", repeat it and send `~/.cache/com.exilebench.overlay/hotkey.log`.
+report", repeat it, click "Open folder" there and send `hotkey.log`
+(`~/.cache/com.exilebench.overlay`).
 
 > **Nové a ve skutečné hře zatím nevyzkoušené**: ověřené jen proti náhradnímu
 > oknu hry na KDE a GNOME (X11 i Wayland) a Openboxu. Napiš mi prosím na
@@ -129,7 +130,8 @@ report", repeat it and send `~/.cache/com.exilebench.overlay/hotkey.log`.
 > - píšou klávesy pro chatové příkazy a hledání ve stashi správný text?
 >
 > Při chybě: Nastavení → Aplikace → „Něco nefunguje?“ → zapni „Log pro nahlášení
-> chyby“, zopakuj ji a pošli `~/.cache/com.exilebench.overlay/hotkey.log`.
+> chyby“, zopakuj ji, klikni tam na „Otevřít složku“ a pošli `hotkey.log`
+> (`~/.cache/com.exilebench.overlay`).
 
 ## Updates · Aktualizace
 
@@ -210,7 +212,7 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
   overlay's keys in the game, what the window did and why it closed: the name
   of the program that took its place (never a window title), whether the mouse
   was over the window and whether a button was held. Only on your PC, and it
-  turns itself off when the app closes.
+  turns itself off when the app closes. "Open folder" beside it shows the file.
 
 > Jako každý web vidí tyto servery tvoji IP adresu a název a verzi programu,
 > který se ptá. Okno vykresluje Microsoft Edge WebView2, součást Windows, na
@@ -240,7 +242,7 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 >   klávesy overlaye, co okno udělalo a proč se zavřelo: název programu, který
 >   se dostal před něj (nikdy titulek okna), jestli byla myš nad oknem a jestli
 >   bylo stisknuté tlačítko. Jen do tvého počítače a po zavření aplikace se
->   sám vypne.
+>   sám vypne. Soubor ukáže tlačítko „Otevřít složku“ vedle něj.
 
 ## Problems, questions, support · Problémy, dotazy, podpora
 
