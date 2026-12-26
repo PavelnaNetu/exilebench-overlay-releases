@@ -198,7 +198,7 @@ There is no account, no login, no usage statistics and no crash reporting.
 | `www.pathofexile.com` (official trade site · oficiální trade web) | on a price check; at start and twice a day for the list of items and mods<br>*při ocenění; po startu a dvakrát denně kvůli seznamu předmětů a modů* | the search filters and the league<br>*filtry hledání a ligu* |
 | `web.poecdn.com` (the game's image server · server s obrázky hry) | when an icon is shown; once about 6 MB of item icons at the first reading of a stash tab<br>*když se zobrazí ikona; jednou asi 6 MB ikon předmětů při prvním čtení truhly* | nothing but the image address<br>*jen adresu obrázku* |
 | `exilebench.com` | at most once an hour, for Currency Exchange prices<br>*nejvýš jednou za hodinu, ceny z Currency Exchange* | nothing · *nic* |
-| `github.com`, `raw.githubusercontent.com` | update check every 6 hours, small shared lists<br>*kontrola nové verze každých 6 hodin, malé sdílené seznamy* | nothing · *nic* |
+| `github.com`, `raw.githubusercontent.com` | update check every hour, small shared lists<br>*kontrola nové verze každou hodinu, malé sdílené seznamy* | nothing · *nic* |
 
 Like any website, these servers see your IP address and the name and version of
 the program that asks. The window is drawn by Microsoft Edge WebView2, a part of
