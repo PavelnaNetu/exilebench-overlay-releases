@@ -1,0 +1,39 @@
+name: Oznámení na Discord
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Verze, třeba v0.2.1
+        required: true
+      rezim:
+        description: nanecisto jen vypíše, zkouska pošle a hned smaže, poslat pošle znovu
+        type: choice
+        options: [nanecisto, zkouska, poslat]
+        default: nanecisto
+
+permissions:
+  contents: read
+
+jobs:
+  posli:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+          REZIM: ${{ inputs.rezim }}
+          WEBHOOK_EXILEBENCH: ${{ secrets.WEBHOOK_EXILEBENCH }}
+          ROLE_EXILEBENCH: ${{ vars.ROLE_EXILEBENCH }}
+        run: |
+          POZNAMKY="$(gh release view "$TAG" --json body --jq .body || true)"; export POZNAMKY
+          case "$REZIM" in
+            nanecisto|zkouska) python3 oznameni.py "$TAG" "--$REZIM" ;;
+            *) python3 oznameni.py "$TAG" ;;
+          esac
