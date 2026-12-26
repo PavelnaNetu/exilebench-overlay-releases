@@ -30,7 +30,7 @@ jobs:
           TAG: ${{ github.event.release.tag_name || inputs.tag }}
           REZIM: ${{ inputs.rezim }}
           WEBHOOK_EXILEBENCH: ${{ secrets.WEBHOOK_EXILEBENCH }}
-          ROLE_EXILEBENCH: ${{ vars.ROLE_EXILEBENCH }}
+          ROLE_EXILEBENCH: "1585349277901656115"   # role ExileBench, not a secret
         run: |
           POZNAMKY="$(gh release view "$TAG" --json body --jq .body || true)"; export POZNAMKY
           case "$REZIM" in
