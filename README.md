@@ -98,7 +98,8 @@ What helps in a report: your distribution, desktop (KDE, GNOME…), X11 or Wayla
 
 For an error: Settings → App → "Something not working?" → turn on "Log for a bug
 report", repeat it, click "Open folder" there and send `hotkey.log`
-(`~/.cache/com.exilebench.overlay`).
+(`~/.cache/com.exilebench.overlay`). The window does not open? The tray icon has
+"Start a log for a bug report" (since 0.1.9).
 
 > **Nové a ve skutečné hře zatím nevyzkoušené**: ověřené jen proti náhradnímu
 > oknu hry na KDE a GNOME (X11 i Wayland) a Openboxu. Napiš mi prosím na
@@ -131,7 +132,8 @@ report", repeat it, click "Open folder" there and send `hotkey.log`
 >
 > Při chybě: Nastavení → Aplikace → „Něco nefunguje?“ → zapni „Log pro nahlášení
 > chyby“, zopakuj ji, klikni tam na „Otevřít složku“ a pošli `hotkey.log`
-> (`~/.cache/com.exilebench.overlay`).
+> (`~/.cache/com.exilebench.overlay`). Neotevře se okno? Ikona v liště má „Start
+> a log for a bug report“ (od verze 0.1.9).
 
 ## Updates · Aktualizace
 
@@ -208,7 +210,9 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
   enter it to mark your own listings, stays there too. On Linux the folders are
   in `~/.config`, `~/.cache` and `~/.local/share`.
 - **Log for a bug report:** off. You can switch it on when you report a problem
-  (Settings → App → "Something not working?"). It notes when you pressed the
+  (Settings → App → "Something not working?", or the tray icon → "Start a log
+  for a bug report"). It notes the overlay's version (on Linux also the system
+  and desktop), when you pressed the
   overlay's keys in the game, what the window did and why it closed: the name
   of the program that took its place (never a window title), whether the mouse
   was over the window and whether a button was held. Only on your PC, and it
@@ -238,7 +242,9 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 >   pokud ho zadáš kvůli označení vlastních nabídek. Na Linuxu jsou ty složky
 >   v `~/.config`, `~/.cache` a `~/.local/share`.
 > - **Log pro nahlášení chyby:** je vypnutý. Můžeš ho zapnout, když hlásíš chybu
->   (Nastavení → Aplikace → „Něco nefunguje?“). Zapisuje, kdy jsi ve hře stiskl
+>   (Nastavení → Aplikace → „Něco nefunguje?“, nebo ikona v liště → „Start a log
+>   for a bug report“). Zapisuje verzi overlaye (na Linuxu i systém a plochu),
+>   kdy jsi ve hře stiskl
 >   klávesy overlaye, co okno udělalo a proč se zavřelo: název programu, který
 >   se dostal před něj (nikdy titulek okna), jestli byla myš nad oknem a jestli
 >   bylo stisknuté tlačítko. Jen do tvého počítače a po zavření aplikace se

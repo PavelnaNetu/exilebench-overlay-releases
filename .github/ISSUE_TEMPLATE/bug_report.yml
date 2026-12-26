@@ -28,7 +28,7 @@ body:
     attributes:
       label: Overlay version · Verze overlaye
       description: "Settings → App → About · Nastavení → Aplikace → O aplikaci"
-      placeholder: "0.1.8"
+      placeholder: "0.1.9"
     validations:
       required: true
   - type: dropdown
@@ -61,7 +61,7 @@ body:
     attributes:
       label: Log
       description: |
-        Only when the window does not open, vanishes, or a key does nothing. Settings → App → "Something not working?" → turn on "Log for a bug report", repeat the bug, click "Open folder" beside it and drag the file `hotkey.log` here. It holds no items and no typed text.
-        Jen když se okno neotevře, samo zmizí nebo klávesa nic nedělá. Nastavení → Aplikace → „Něco nefunguje?“ → zapni „Log pro nahlášení chyby“, zopakuj chybu, klikni vedle na „Otevřít složku“ a přetáhni sem soubor `hotkey.log`. Nejsou v něm předměty ani napsaný text.
+        Only when the window does not open, vanishes, or a key does nothing. Settings → App → "Something not working?" → turn on "Log for a bug report", repeat the bug, click "Open folder" beside it and drag the file `hotkey.log` here. The window does not open at all? Right-click the tray icon → "Start a log for a bug report", repeat the bug, click there again (since 0.1.9). It holds no items and no typed text.
+        Jen když se okno neotevře, samo zmizí nebo klávesa nic nedělá. Nastavení → Aplikace → „Něco nefunguje?“ → zapni „Log pro nahlášení chyby“, zopakuj chybu, klikni vedle na „Otevřít složku“ a přetáhni sem soubor `hotkey.log`. Okno se vůbec neotevře? Pravé tlačítko na ikoně v liště → „Start a log for a bug report“, zopakuj chybu a klikni tam znovu (od verze 0.1.9). Nejsou v něm předměty ani napsaný text.
 
         Windows: `%LOCALAPPDATA%\com.exilebench.overlay` · Linux: `~/.cache/com.exilebench.overlay`
