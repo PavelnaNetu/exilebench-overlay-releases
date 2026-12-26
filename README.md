@@ -16,23 +16,34 @@ for on the official trade site, with filters that make sense to a trader.
 It ships no game data and reads the public trade data at runtime, so a game
 patch does not need an app update.
 
-It can also show a price beside each expedition reward ("Runeshape
-Combinations"): set a key or a controller button in Settings → App and press it
-with the list open (Windows only for now).
+It can also
 
-For **Windows** and, new and not yet tried in the real game, for **Linux**.
+- turn a build (a Path of Building code or a `.build` file) into a **shopping
+  list** with prices;
+- list what is in an open **stash tab** and what it is worth, and show a price
+  beside each expedition reward ("Runeshape Combinations"): set a key or a
+  controller button in Settings → App (Windows only for now);
+- chart the **wealth** in your special stash tabs (Windows only for now);
+- be controlled with a **controller** in the price window.
+
+For **Windows** and **Linux**. On Linux only a few players have tried it so far.
 
 > Najeď ve hře na předmět a stiskni **Ctrl+D**: overlay ukáže, za kolik se
 > prodává na oficiálním trade webu, s filtry, které dávají smysl obchodníkovi.
 > Nenese v sobě žádná herní data, čte veřejná data trade webu, takže kvůli
 > patchi hry není potřeba nová verze.
 >
-> Umí i ukázat cenu vedle odměn z expedice („Runeshape Combinations“): nastav si
-> klávesu nebo tlačítko na ovladači v Nastavení → Aplikace a stiskni ho, když
-> máš seznam otevřený (zatím jen Windows).
+> Umí také
 >
-> Pro **Windows** a nově i pro **Linux**, kde ho ve skutečné hře zatím nikdo
-> nezkoušel.
+> - udělat z buildu (kód z Path of Building nebo soubor `.build`) **nákupní
+>   seznam** s cenami;
+> - vypsat, co leží v otevřené **záložce truhly** a jakou to má hodnotu, a ukázat
+>   cenu vedle odměn z expedice („Runeshape Combinations“): nastav si klávesu nebo
+>   tlačítko na ovladači v Nastavení → Aplikace (zatím jen Windows);
+> - kreslit graf **jmění** ve speciálních záložkách (zatím jen Windows);
+> - nechat se v okně s cenou ovládat **ovladačem**.
+>
+> Pro **Windows** a **Linux**. Na Linuxu ho zatím zkoušelo jen pár hráčů.
 
 ## Install on Windows · Instalace na Windows
 
@@ -68,9 +79,10 @@ the installer downloads it from Microsoft if it is missing.
 
 ## Install on Linux · Instalace na Linuxu
 
-**New, and not yet tried in the real game**: tested only against a stand-in game
-window on KDE and GNOME (X11 and Wayland) and Openbox. Please tell me on
-[Discord](https://exilebench.com/discord) how it went, also when it works.
+**Little tried in the real game so far**: one player reported that it works. I
+test it against a stand-in game window on KDE and GNOME (X11 and Wayland) and
+Openbox. Please tell me on [Discord](https://exilebench.com/discord) how it
+went, also when it works.
 
 1. Download `ExileBench-Overlay_<version>_x86_64.AppImage` from the
    [latest release](https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest)
@@ -85,7 +97,8 @@ Proton). Not the game mode of Steam Deck. Your desktop may ask whether the
 program may control the keyboard: allow it, that is how it copies the item.
 GNOME shows a tray icon only with an extension; without it, start the program
 again to open its window. About 82 MB, because the part that draws the window
-(WebKitGTK) travels inside. Prices beside expedition rewards are missing.
+(WebKitGTK) travels inside. Missing on Linux: stash prices, wealth, prices beside
+expedition rewards and the controller button that opens the window.
 
 What helps in a report: your distribution, desktop (KDE, GNOME…), X11 or Wayland, and
 
@@ -99,11 +112,12 @@ What helps in a report: your distribution, desktop (KDE, GNOME…), X11 or Wayla
 For an error: Settings → App → "Something not working?" → turn on "Log for a bug
 report", repeat it, click "Open folder" there and send `hotkey.log`
 (`~/.cache/com.exilebench.overlay`). The window does not open? The tray icon has
-"Start a log for a bug report" (since 0.1.9).
+"Start a log for a bug report".
 
-> **Nové a ve skutečné hře zatím nevyzkoušené**: ověřené jen proti náhradnímu
-> oknu hry na KDE a GNOME (X11 i Wayland) a Openboxu. Napiš mi prosím na
-> [Discord](https://exilebench.com/discord), jak to šlo, i když to funguje.
+> **Ve skutečné hře zatím málo vyzkoušené**: jeden hráč napsal, že funguje. Sám
+> ho zkouším proti náhradnímu oknu hry na KDE a GNOME (X11 i Wayland)
+> a Openboxu. Napiš mi prosím na [Discord](https://exilebench.com/discord), jak
+> to šlo, i když to funguje.
 >
 > 1. Stáhni `ExileBench-Overlay_<verze>_x86_64.AppImage`
 >    z [poslední verze](https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest)
@@ -118,7 +132,8 @@ report", repeat it, click "Open folder" there and send `hotkey.log`
 > program ovládat klávesnici: povol to, tak kopíruje předmět. GNOME ukazuje
 > ikonu v liště jen s rozšířením; bez něj spusť program znovu a otevře se jeho
 > okno. Má asi 82 MB, protože si nese i část, která kreslí okno (WebKitGTK).
-> Chybí ceny vedle odměn z expedice.
+> Na Linuxu chybí ceny v truhle, jmění, ceny vedle odměn z expedice a tlačítko
+> ovladače, které okno otevře.
 >
 > Co v hlášení pomůže: distribuce, plocha (KDE, GNOME…), X11 nebo Wayland a
 >
@@ -133,7 +148,7 @@ report", repeat it, click "Open folder" there and send `hotkey.log`
 > Při chybě: Nastavení → Aplikace → „Něco nefunguje?“ → zapni „Log pro nahlášení
 > chyby“, zopakuj ji, klikni tam na „Otevřít složku“ a pošli `hotkey.log`
 > (`~/.cache/com.exilebench.overlay`). Neotevře se okno? Ikona v liště má „Start
-> a log for a bug report“ (od verze 0.1.9).
+> a log for a bug report“.
 
 ## Updates · Aktualizace
 
@@ -181,7 +196,7 @@ There is no account, no login, no usage statistics and no crash reporting.
 | It talks to · Spojuje se s | When · Kdy | What it sends · Co posílá |
 |---|---|---|
 | `www.pathofexile.com` (official trade site · oficiální trade web) | on a price check; at start and twice a day for the list of items and mods<br>*při ocenění; po startu a dvakrát denně kvůli seznamu předmětů a modů* | the search filters and the league<br>*filtry hledání a ligu* |
-| `web.poecdn.com` (the game's image server · server s obrázky hry) | when an icon is shown<br>*když se zobrazí ikona* | nothing but the image address<br>*jen adresu obrázku* |
+| `web.poecdn.com` (the game's image server · server s obrázky hry) | when an icon is shown; once about 6 MB of item icons at the first reading of a stash tab<br>*když se zobrazí ikona; jednou asi 6 MB ikon předmětů při prvním čtení truhly* | nothing but the image address<br>*jen adresu obrázku* |
 | `exilebench.com` | at most once an hour, for Currency Exchange prices<br>*nejvýš jednou za hodinu, ceny z Currency Exchange* | nothing · *nic* |
 | `github.com`, `raw.githubusercontent.com` | update check every 6 hours, small shared lists<br>*kontrola nové verze každých 6 hodin, malé sdílené seznamy* | nothing · *nic* |
 
@@ -192,19 +207,24 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 - **Keyboard:** it reacts only to the keys you set, and only while the game or
   the overlay is in front. It does not record what you type.
 - **Clipboard:** Ctrl+D presses Ctrl+C in the game once and reads the copied
-  item. Text that is not an item is ignored.
-- **Controller:** only if you set a button for the reward prices. Then it
-  notices that button while the game or the overlay is in front.
-- **Screen:** only if you set a key or a controller button for expedition
-  reward prices (off by default). Each press takes one picture of the left side of the game, reads
-  the rewards from it on your PC and throws it away. It is never saved or sent.
+  item. Text that is not an item is ignored. The keys you set for chat commands
+  and stash search, and "Find in the tab", paste their text into the game and
+  give your clipboard back.
+- **Controller:** while the overlay's window is in front, it can be controlled
+  with a controller (can be switched off). In the game it notices only the
+  buttons you set, none by default.
+- **Screen:** only if you set a key or a controller button for prices in the
+  stash and at expedition rewards (off by default). Each press takes one picture of the left side of the game, reads
+  the items or rewards from it on your PC and throws it away. It is never saved or sent.
   While the prices are shown (15 seconds at most) it notices clicks, keys and
   controller input, only to hide them again; none of it is recorded.
 - **Game:** it does not read the game's memory and changes nothing in the game.
   From its files it reads only the graphics settings, to tell you when the game
-  is set to Fullscreen, and it asks Windows whether the game runs as
+  is set to Fullscreen, and, for the shopping list, the names of the builds in its
+  planner and the one you pick. It asks Windows whether the game runs as
   administrator.
-- **On your PC:** settings, the window size and watched items are in
+- **On your PC:** settings, the window size, watched items, shopping lists and
+  the history of your wealth (can be switched off and deleted) are in
   `%APPDATA%\com.exilebench.overlay`, downloaded trade data in
   `%LOCALAPPDATA%\com.exilebench.overlay`. Your trade account name, if you
   enter it to mark your own listings, stays there too. On Linux the folders are
@@ -225,18 +245,23 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 > - **Klávesnice:** reaguje jen na klávesy, které nastavíš, a jen když je
 >   v popředí hra nebo overlay. Nezaznamenává, co píšeš.
 > - **Schránka:** Ctrl+D stiskne ve hře jednou Ctrl+C a přečte zkopírovaný
->   předmět. Text, který není předmět, ignoruje.
-> - **Ovladač:** jen když si nastavíš tlačítko pro ceny odměn. Pak si všímá
->   toho tlačítka, dokud je v popředí hra nebo overlay.
+>   předmět. Text, který není předmět, ignoruje. Klávesy, které si nastavíš pro
+>   chatové příkazy a hledání ve stashi, a tlačítko „Najít v záložce“ vloží svůj
+>   text do hry a schránku ti vrátí.
+> - **Ovladač:** když je v popředí okno overlaye, jde ovládat ovladačem (dá se
+>   vypnout). Ve hře si všímá jen tlačítek, která nastavíš; samo není nastavené
+>   žádné.
 > - **Obrazovka:** jen když si nastavíš klávesu nebo tlačítko na ovladači pro
->   ceny odměn z expedice (jinak je funkce vypnutá). Každý stisk vyfotí jednou levou část hry, na tvém
->   počítači z ní přečte odměny a obrázek zahodí. Nikdy se neukládá ani neposílá.
+>   ceny v truhle a u odměn z expedice (jinak je funkce vypnutá). Každý stisk vyfotí jednou levou část hry, na tvém
+>   počítači z ní přečte předměty nebo odměny a obrázek zahodí. Nikdy se neukládá ani neposílá.
 >   Dokud ceny svítí (nejvýš 15 vteřin), všímá si kliknutí, kláves a ovladače,
 >   jen aby je zase schoval; nic z toho se nezaznamenává.
 > - **Hra:** nečte paměť hry a nic ve hře nemění. Z jejích souborů čte jen
 >   nastavení grafiky, aby tě upozornil, když je hra nastavená na Fullscreen,
->   a Windows se zeptá, jestli hra neběží jako správce.
-> - **V tvém počítači:** nastavení, velikost okna a sledované předměty jsou
+>   a kvůli nákupnímu seznamu názvy buildů v jejím plánovači a ten, který si
+>   vybereš. Windows se zeptá, jestli hra neběží jako správce.
+> - **V tvém počítači:** nastavení, velikost okna, sledované předměty, nákupní
+>   seznamy a historie jmění (dá se vypnout i smazat) jsou
 >   v `%APPDATA%\com.exilebench.overlay`, stažená data trade webu
 >   v `%LOCALAPPDATA%\com.exilebench.overlay`. Zůstává tam i jméno tvého účtu,
 >   pokud ho zadáš kvůli označení vlastních nabídek. Na Linuxu jsou ty složky
