@@ -108,7 +108,7 @@ def main():
     odpoved = volej(webhook + "?wait=true", telo)
     if zkouska:
         volej(f"{webhook}/messages/{odpoved['id']}", metoda="DELETE")
-    print("Zkouška v pořádku, zpráva smazaná" if zkouska else f"{tag}: odesláno")
+    print(f"Zkouška v pořádku, kanál {odpoved['channel_id']}, zpráva smazaná" if zkouska else f"{tag}: odesláno")
 
 
 if __name__ == "__main__":
