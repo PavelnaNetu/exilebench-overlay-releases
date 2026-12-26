@@ -204,7 +204,7 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
   From its files it reads only the graphics settings, to tell you when the game
   is set to Fullscreen, and it asks Windows whether the game runs as
   administrator.
-- **On your PC:** settings and watched items are in
+- **On your PC:** settings, the window size and watched items are in
   `%APPDATA%\com.exilebench.overlay`, downloaded trade data in
   `%LOCALAPPDATA%\com.exilebench.overlay`. Your trade account name, if you
   enter it to mark your own listings, stays there too. On Linux the folders are
@@ -236,7 +236,7 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 > - **Hra:** nečte paměť hry a nic ve hře nemění. Z jejích souborů čte jen
 >   nastavení grafiky, aby tě upozornil, když je hra nastavená na Fullscreen,
 >   a Windows se zeptá, jestli hra neběží jako správce.
-> - **V tvém počítači:** nastavení a sledované předměty jsou
+> - **V tvém počítači:** nastavení, velikost okna a sledované předměty jsou
 >   v `%APPDATA%\com.exilebench.overlay`, stažená data trade webu
 >   v `%LOCALAPPDATA%\com.exilebench.overlay`. Zůstává tam i jméno tvého účtu,
 >   pokud ho zadáš kvůli označení vlastních nabídek. Na Linuxu jsou ty složky
