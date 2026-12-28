@@ -20,17 +20,19 @@ It can also
 
 - turn a build (a Path of Building code or a `.build` file) into a **shopping
   list** with prices;
-- show prices of what is open in the game, all with one key (on Windows also a
-  controller button) you set in Settings → App → "Prices in the stash and at
-  expedition rewards": a **stash
-  tab** with its total, the window of a **Ritual**, a **merchant** who offers
+- show where **currency** and everything else on the Currency Exchange sells
+  best, and what to ask for it in whole orbs;
+- show prices of what is open in the game, all with one key or controller button
+  you set in Settings → App → "Prices in the stash and at expedition rewards": a
+  **stash tab** with its total, the window of a **Ritual**, a **merchant** who offers
   uniques in a map (Guidance of the Peaks, Moment of Zen) and the **expedition
   rewards** ("Runeshape Combinations");
 - chart the **wealth** in your special stash tabs;
 - send **chat commands** and stash searches with a key (Settings → Shortcuts):
   hideout, guild hideout, character selection and leaving the party are ready,
   just set a key;
-- be controlled with a **controller** in the price window.
+- work with a **controller**: a button opens the price check (Settings → App) and
+  the price window can be controlled with it.
 
 For **Windows** and **Linux**.
 
@@ -43,8 +45,10 @@ For **Windows** and **Linux**.
 >
 > - udělat z buildu (kód z Path of Building nebo soubor `.build`) **nákupní
 >   seznam** s cenami;
-> - ukázat ceny toho, co máš ve hře otevřené, vždy stejnou klávesou (na Windows
->   i tlačítkem ovladače), kterou si nastavíš v Nastavení → Aplikace → „Ceny
+> - ukázat, kde se **currency** a všechno ostatní z Currency Exchange prodá
+>   nejlíp a kolik za to chtít v celých orbech;
+> - ukázat ceny toho, co máš ve hře otevřené, vždy stejnou klávesou nebo
+>   tlačítkem ovladače, které si nastavíš v Nastavení → Aplikace → „Ceny
 >   v truhle a u odměn z expedice“:
 >   **záložku truhly** i se součtem, okno **rituálu**, **obchodníka**, který
 >   v mapě nabízí uniky (Guidance of the Peaks, Moment of Zen), a **odměny
@@ -53,7 +57,8 @@ For **Windows** and **Linux**.
 > - poslat klávesou **chatový příkaz** nebo hledání ve stashi (Nastavení →
 >   Zkratky): hideout, hideout guildy, výběr postavy a opuštění party jsou
 >   připravené, stačí nastavit klávesu;
-> - nechat se v okně s cenou ovládat **ovladačem**.
+> - fungovat s **ovladačem**: tlačítko otevře ocenění předmětu (Nastavení →
+>   Aplikace) a okno s cenou se jím dá ovládat.
 >
 > Pro **Windows** a **Linux**.
 
@@ -106,10 +111,10 @@ desktop on X11, or on Wayland with the game in Xwayland (the usual way of
 Proton). Not the game mode of Steam Deck. Your desktop may ask whether the
 program may control the keyboard: allow it, that is how it copies the item.
 GNOME shows a tray icon only with an extension; without it, start the program
-again to open its window. About 83 MB, because the part that draws the window
-(WebKitGTK) travels inside. Missing on Linux: controller buttons that work in the
-game, for the price check and for the prices of the stash and rewards. In the
-overlay's window the left stick works, the D-pad does not.
+again to open its window. About 82 MB, because the part that draws the window
+(WebKitGTK) travels inside. With a controller: in the overlay's window the left
+stick works, the D-pad does not. The mute button of a DualSense or DualSense Edge
+needs the controller rules that come with Steam (package `steam-devices`).
 
 Does your character make a step on Ctrl+D? Set another key, e.g. Ctrl+X
 (Settings → App → "Key to price-check an item").
@@ -145,9 +150,10 @@ report", repeat it, click "Open folder" there and send `hotkey.log`
 > běžně pouští). Ne herní režim Steam Decku. Plocha se může zeptat, jestli smí
 > program ovládat klávesnici: povol to, tak kopíruje předmět. GNOME ukazuje
 > ikonu v liště jen s rozšířením; bez něj spusť program znovu a otevře se jeho
-> okno. Má asi 83 MB, protože si nese i část, která kreslí okno (WebKitGTK).
-> Na Linuxu chybí tlačítka ovladače, která fungují ve hře, pro ocenění předmětu
-> i pro ceny v truhle a u odměn. V okně overlaye funguje levá páčka, D-pad ne.
+> okno. Má asi 82 MB, protože si nese i část, která kreslí okno (WebKitGTK).
+> S ovladačem: v okně overlaye funguje levá páčka, D-pad ne. Tlačítko mute na
+> DualSense a DualSense Edge potřebuje pravidla pro ovladače, která jsou součástí
+> Steamu (balíček `steam-devices`).
 >
 > Udělá postava po Ctrl+D krok? Nastav si jinou klávesu, třeba Ctrl+X (Nastavení →
 > Aplikace → „Klávesa pro ocenění itemu“).
