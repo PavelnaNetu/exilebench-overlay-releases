@@ -20,6 +20,8 @@ It can also
 
 - turn a build (a Path of Building code or a `.build` file) into a **shopping
   list** with prices;
+- **find an upgrade** for a rare or magic item you own: pick which mods should be
+  better, and each listing says what you gain and what you lose;
 - show where **currency** and everything else on the Currency Exchange sells
   best, and what to ask for it in whole orbs;
 - show prices of what is open in the game, all with one key or controller button
@@ -45,6 +47,8 @@ For **Windows** and **Linux**.
 >
 > - udělat z buildu (kód z Path of Building nebo soubor `.build`) **nákupní
 >   seznam** s cenami;
+> - **najít upgrade** k tvému rare nebo magic předmětu: vybereš, které mody mají
+>   být lepší, a u každé nabídky vidíš, co získáš a co ztratíš;
 > - ukázat, kde se **currency** a všechno ostatní z Currency Exchange prodá
 >   nejlíp a kolik za to chtít v celých orbech;
 > - ukázat ceny toho, co máš ve hře otevřené, vždy stejnou klávesou nebo
@@ -240,8 +244,8 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
   buttons you set, none by default.
 - **Screen:** only if you set a key or a controller button for prices in the
   stash and at expedition rewards (off by default). Each press takes one picture
-  of the left side of the game, reads the stash tab, Ritual, merchant or rewards
-  from it on your PC and throws it away. It is never saved or sent.
+  of the game window, reads the stash tab, Ritual, merchant or rewards from it on
+  your PC and throws it away. It is never saved or sent.
   While the prices are shown (15 seconds at most) it notices clicks, keys and
   controller input, only to hide them again; none of it is recorded.
 - **Game:** it does not read the game's memory and changes nothing in the game.
@@ -279,7 +283,7 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 >   žádné.
 > - **Obrazovka:** jen když si nastavíš klávesu nebo tlačítko na ovladači pro
 >   ceny v truhle a u odměn z expedice (jinak je funkce vypnutá). Každý stisk
->   vyfotí jednou levou část hry, na tvém počítači z ní přečte záložku truhly,
+>   vyfotí jednou okno hry, na tvém počítači z něj přečte záložku truhly,
 >   rituál, obchodníka nebo odměny a obrázek zahodí. Nikdy se neukládá ani
 >   neposílá.
 >   Dokud ceny svítí (nejvýš 15 vteřin), všímá si kliknutí, kláves a ovladače,
