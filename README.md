@@ -20,13 +20,19 @@ It can also
 
 - turn a build (a Path of Building code or a `.build` file) into a **shopping
   list** with prices;
-- list what is in an open **stash tab** and what it is worth, and show a price
-  beside each expedition reward ("Runeshape Combinations"): set a key or a
-  controller button in Settings → App (Windows only for now);
-- chart the **wealth** in your special stash tabs (Windows only for now);
+- show prices of what is open in the game, all with one key (on Windows also a
+  controller button) you set in Settings → App → "Prices in the stash and at
+  expedition rewards": a **stash
+  tab** with its total, the window of a **Ritual**, a **merchant** who offers
+  uniques in a map (Guidance of the Peaks, Moment of Zen) and the **expedition
+  rewards** ("Runeshape Combinations");
+- chart the **wealth** in your special stash tabs;
+- send **chat commands** and stash searches with a key (Settings → Shortcuts):
+  hideout, guild hideout, character selection and leaving the party are ready,
+  just set a key;
 - be controlled with a **controller** in the price window.
 
-For **Windows** and **Linux**. On Linux only a few players have tried it so far.
+For **Windows** and **Linux**, where only a few players have tried it so far.
 
 > Najeď ve hře na předmět a stiskni **Ctrl+D**: overlay ukáže, za kolik se
 > prodává na oficiálním trade webu, s filtry, které dávají smysl obchodníkovi.
@@ -37,13 +43,19 @@ For **Windows** and **Linux**. On Linux only a few players have tried it so far.
 >
 > - udělat z buildu (kód z Path of Building nebo soubor `.build`) **nákupní
 >   seznam** s cenami;
-> - vypsat, co leží v otevřené **záložce truhly** a jakou to má hodnotu, a ukázat
->   cenu vedle odměn z expedice („Runeshape Combinations“): nastav si klávesu nebo
->   tlačítko na ovladači v Nastavení → Aplikace (zatím jen Windows);
-> - kreslit graf **jmění** ve speciálních záložkách (zatím jen Windows);
+> - ukázat ceny toho, co máš ve hře otevřené, vždy stejnou klávesou (na Windows
+>   i tlačítkem ovladače), kterou si nastavíš v Nastavení → Aplikace → „Ceny
+>   v truhle a u odměn z expedice“:
+>   **záložku truhly** i se součtem, okno **rituálu**, **obchodníka**, který
+>   v mapě nabízí uniky (Guidance of the Peaks, Moment of Zen), a **odměny
+>   z expedice** („Runeshape Combinations“);
+> - kreslit graf **jmění** ve speciálních záložkách;
+> - poslat klávesou **chatový příkaz** nebo hledání ve stashi (Nastavení →
+>   Zkratky): hideout, hideout guildy, výběr postavy a opuštění party jsou
+>   připravené, stačí nastavit klávesu;
 > - nechat se v okně s cenou ovládat **ovladačem**.
 >
-> Pro **Windows** a **Linux**. Na Linuxu ho zatím zkoušelo jen pár hráčů.
+> Pro **Windows** a **Linux**, kde ho zatím zkoušelo jen pár hráčů.
 
 ## Install on Windows · Instalace na Windows
 
@@ -79,8 +91,10 @@ the installer downloads it from Microsoft if it is missing.
 
 ## Install on Linux · Instalace na Linuxu
 
-**Little tried in the real game so far**: one player reported that it works. I
-test it against a stand-in game window on KDE and GNOME (X11 and Wayland) and
+**Little tried in the real game so far**: two players reported that it works,
+one of them on SteamOS. Prices of the stash, a Ritual, a merchant and expedition
+rewards are new on Linux in 0.3.0 and nobody has tried them in the real game yet. I
+test against a stand-in game window on KDE and GNOME (X11 and Wayland) and
 Openbox. Please tell me on [Discord](https://exilebench.com/discord) how it
 went, also when it works.
 
@@ -96,9 +110,13 @@ desktop on X11, or on Wayland with the game in Xwayland (the usual way of
 Proton). Not the game mode of Steam Deck. Your desktop may ask whether the
 program may control the keyboard: allow it, that is how it copies the item.
 GNOME shows a tray icon only with an extension; without it, start the program
-again to open its window. About 82 MB, because the part that draws the window
-(WebKitGTK) travels inside. Missing on Linux: stash prices, wealth, prices beside
-expedition rewards and the controller button that opens the window.
+again to open its window. About 83 MB, because the part that draws the window
+(WebKitGTK) travels inside. Missing on Linux: controller buttons that work in the
+game, for the price check and for the prices of the stash and rewards. In the
+overlay's window the left stick works, the D-pad does not.
+
+Known problem: one player's character makes a step to the right on Ctrl+D. Another
+key works for that player, e.g. Ctrl+X (Settings → App → "Key to price-check an item").
 
 What helps in a report: your distribution, desktop (KDE, GNOME…), X11 or Wayland, and
 
@@ -108,15 +126,19 @@ What helps in a report: your distribution, desktop (KDE, GNOME…), X11 or Wayla
   keyboard again after Esc? Any key stuck, any step by itself?
 - does the system ask again next time for the permission to control the keyboard?
 - do the keys for chat commands and stash search type the right text?
+- does the prices key show a list over a stash tab, a Ritual and a merchant, and
+  prices beside the expedition rewards?
 
 For an error: Settings → App → "Something not working?" → turn on "Log for a bug
 report", repeat it, click "Open folder" there and send `hotkey.log`
 (`~/.cache/com.exilebench.overlay`). The window does not open? The tray icon has
 "Start a log for a bug report".
 
-> **Ve skutečné hře zatím málo vyzkoušené**: jeden hráč napsal, že funguje. Sám
-> ho zkouším proti náhradnímu oknu hry na KDE a GNOME (X11 i Wayland)
-> a Openboxu. Napiš mi prosím na [Discord](https://exilebench.com/discord), jak
+> **Ve skutečné hře zatím málo vyzkoušené**: dva hráči napsali, že funguje, jeden
+> z nich na SteamOS. Ceny v truhle, v rituálu, u obchodníka a u odměn z expedice
+> jsou na Linuxu nové ve verzi 0.3.0 a ve skutečné hře je tam ještě nikdo
+> nezkusil. Sám ho zkouším proti náhradnímu oknu hry na KDE a GNOME (X11
+> i Wayland) a Openboxu. Napiš mi prosím na [Discord](https://exilebench.com/discord), jak
 > to šlo, i když to funguje.
 >
 > 1. Stáhni `ExileBench-Overlay_<verze>_x86_64.AppImage`
@@ -131,9 +153,13 @@ report", repeat it, click "Open folder" there and send `hotkey.log`
 > běžně pouští). Ne herní režim Steam Decku. Plocha se může zeptat, jestli smí
 > program ovládat klávesnici: povol to, tak kopíruje předmět. GNOME ukazuje
 > ikonu v liště jen s rozšířením; bez něj spusť program znovu a otevře se jeho
-> okno. Má asi 82 MB, protože si nese i část, která kreslí okno (WebKitGTK).
-> Na Linuxu chybí ceny v truhle, jmění, ceny vedle odměn z expedice a tlačítko
-> ovladače, které okno otevře.
+> okno. Má asi 83 MB, protože si nese i část, která kreslí okno (WebKitGTK).
+> Na Linuxu chybí tlačítka ovladače, která fungují ve hře, pro ocenění předmětu
+> i pro ceny v truhle a u odměn. V okně overlaye funguje levá páčka, D-pad ne.
+>
+> Známá chyba: jednomu hráči udělá postava po Ctrl+D krok doprava. S jinou
+> klávesou mu to funguje, třeba Ctrl+X (Nastavení → Aplikace → „Klávesa pro
+> ocenění itemu“).
 >
 > Co v hlášení pomůže: distribuce, plocha (KDE, GNOME…), X11 nebo Wayland a
 >
@@ -144,6 +170,8 @@ report", repeat it, click "Open folder" there and send `hotkey.log`
 >   se klávesa, neudělala postava krok sama?
 > - ptá se systém příště znovu na povolení ovládat klávesnici?
 > - píšou klávesy pro chatové příkazy a hledání ve stashi správný text?
+> - ukáže klávesa pro ceny seznam nad záložkou truhly, rituálem a obchodníkem
+>   a ceny vedle odměn z expedice?
 >
 > Při chybě: Nastavení → Aplikace → „Něco nefunguje?“ → zapni „Log pro nahlášení
 > chyby“, zopakuj ji, klikni tam na „Otevřít složku“ a pošli `hotkey.log`
@@ -196,8 +224,8 @@ There is no account, no login, no usage statistics and no crash reporting.
 | It talks to · Spojuje se s | When · Kdy | What it sends · Co posílá |
 |---|---|---|
 | `www.pathofexile.com` (official trade site · oficiální trade web) | on a price check; at start and twice a day for the list of items and mods<br>*při ocenění; po startu a dvakrát denně kvůli seznamu předmětů a modů* | the search filters and the league<br>*filtry hledání a ligu* |
-| `web.poecdn.com` (the game's image server · server s obrázky hry) | when an icon is shown; once about 6 MB of item icons at the first reading of a stash tab<br>*když se zobrazí ikona; jednou asi 6 MB ikon předmětů při prvním čtení truhly* | nothing but the image address<br>*jen adresu obrázku* |
-| `exilebench.com` | at most once an hour, for Currency Exchange prices<br>*nejvýš jednou za hodinu, ceny z Currency Exchange* | nothing · *nic* |
+| `web.poecdn.com` (the game's image server · server s obrázky hry) | when an icon is shown; once about 6 MB of item icons at the first reading of a stash tab, and once about 9 MB of pictures of uniques at the first Ritual or merchant<br>*když se zobrazí ikona; jednou asi 6 MB ikon předmětů při prvním čtení truhly a jednou asi 9 MB obrázků uniků u prvního rituálu nebo obchodníka* | nothing but the image address<br>*jen adresu obrázku* |
+| `exilebench.com` | at most once an hour each: Currency Exchange prices and, when you use them at a Ritual or a merchant, rough prices of uniques (from poe.ninja)<br>*nejvýš jednou za hodinu: ceny z Currency Exchange a při použití u rituálu nebo obchodníka orientační ceny uniků (z poe.ninja)* | nothing · *nic* |
 | `github.com`, `raw.githubusercontent.com` | update check every hour, small shared lists<br>*kontrola nové verze každou hodinu, malé sdílené seznamy* | nothing · *nic* |
 
 Like any website, these servers see your IP address and the name and version of
@@ -214,8 +242,9 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
   with a controller (can be switched off). In the game it notices only the
   buttons you set, none by default.
 - **Screen:** only if you set a key or a controller button for prices in the
-  stash and at expedition rewards (off by default). Each press takes one picture of the left side of the game, reads
-  the items or rewards from it on your PC and throws it away. It is never saved or sent.
+  stash and at expedition rewards (off by default). Each press takes one picture
+  of the left side of the game, reads the stash tab, Ritual, merchant or rewards
+  from it on your PC and throws it away. It is never saved or sent.
   While the prices are shown (15 seconds at most) it notices clicks, keys and
   controller input, only to hide them again; none of it is recorded.
 - **Game:** it does not read the game's memory and changes nothing in the game.
@@ -252,8 +281,10 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 >   vypnout). Ve hře si všímá jen tlačítek, která nastavíš; samo není nastavené
 >   žádné.
 > - **Obrazovka:** jen když si nastavíš klávesu nebo tlačítko na ovladači pro
->   ceny v truhle a u odměn z expedice (jinak je funkce vypnutá). Každý stisk vyfotí jednou levou část hry, na tvém
->   počítači z ní přečte předměty nebo odměny a obrázek zahodí. Nikdy se neukládá ani neposílá.
+>   ceny v truhle a u odměn z expedice (jinak je funkce vypnutá). Každý stisk
+>   vyfotí jednou levou část hry, na tvém počítači z ní přečte záložku truhly,
+>   rituál, obchodníka nebo odměny a obrázek zahodí. Nikdy se neukládá ani
+>   neposílá.
 >   Dokud ceny svítí (nejvýš 15 vteřin), všímá si kliknutí, kláves a ovladače,
 >   jen aby je zase schoval; nic z toho se nezaznamenává.
 > - **Hra:** nečte paměť hry a nic ve hře nemění. Z jejích souborů čte jen
