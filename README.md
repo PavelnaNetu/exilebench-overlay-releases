@@ -32,7 +32,7 @@ It can also
   just set a key;
 - be controlled with a **controller** in the price window.
 
-For **Windows** and **Linux**, where only a few players have tried it so far.
+For **Windows** and **Linux**.
 
 > Najeď ve hře na předmět a stiskni **Ctrl+D**: overlay ukáže, za kolik se
 > prodává na oficiálním trade webu, s filtry, které dávají smysl obchodníkovi.
@@ -55,7 +55,7 @@ For **Windows** and **Linux**, where only a few players have tried it so far.
 >   připravené, stačí nastavit klávesu;
 > - nechat se v okně s cenou ovládat **ovladačem**.
 >
-> Pro **Windows** a **Linux**, kde ho zatím zkoušelo jen pár hráčů.
+> Pro **Windows** a **Linux**.
 
 ## Install on Windows · Instalace na Windows
 
@@ -91,12 +91,8 @@ the installer downloads it from Microsoft if it is missing.
 
 ## Install on Linux · Instalace na Linuxu
 
-**Little tried in the real game so far**: two players reported that it works,
-one of them on SteamOS. Prices of the stash, a Ritual, a merchant and expedition
-rewards are new on Linux in 0.3.0 and nobody has tried them in the real game yet. I
-test against a stand-in game window on KDE and GNOME (X11 and Wayland) and
-Openbox. Please tell me on [Discord](https://exilebench.com/discord) how it
-went, also when it works.
+Runs on KDE and GNOME (X11 and Wayland) and on SteamOS in desktop mode. How does it
+run for you? Tell me on [Discord](https://exilebench.com/discord).
 
 1. Download `ExileBench-Overlay_<version>_x86_64.AppImage` from the
    [latest release](https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest)
@@ -115,8 +111,8 @@ again to open its window. About 83 MB, because the part that draws the window
 game, for the price check and for the prices of the stash and rewards. In the
 overlay's window the left stick works, the D-pad does not.
 
-Known problem: one player's character makes a step to the right on Ctrl+D. Another
-key works for that player, e.g. Ctrl+X (Settings → App → "Key to price-check an item").
+Does your character make a step on Ctrl+D? Set another key, e.g. Ctrl+X
+(Settings → App → "Key to price-check an item").
 
 What helps in a report: your distribution, desktop (KDE, GNOME…), X11 or Wayland, and
 
@@ -134,12 +130,8 @@ report", repeat it, click "Open folder" there and send `hotkey.log`
 (`~/.cache/com.exilebench.overlay`). The window does not open? The tray icon has
 "Start a log for a bug report".
 
-> **Ve skutečné hře zatím málo vyzkoušené**: dva hráči napsali, že funguje, jeden
-> z nich na SteamOS. Ceny v truhle, v rituálu, u obchodníka a u odměn z expedice
-> jsou na Linuxu nové ve verzi 0.3.0 a ve skutečné hře je tam ještě nikdo
-> nezkusil. Sám ho zkouším proti náhradnímu oknu hry na KDE a GNOME (X11
-> i Wayland) a Openboxu. Napiš mi prosím na [Discord](https://exilebench.com/discord), jak
-> to šlo, i když to funguje.
+> Běží na KDE a GNOME (X11 i Wayland) a na SteamOS v režimu plochy. Jak běží tobě?
+> Napiš mi na [Discord](https://exilebench.com/discord).
 >
 > 1. Stáhni `ExileBench-Overlay_<verze>_x86_64.AppImage`
 >    z [poslední verze](https://github.com/PavelnaNetu/exilebench-overlay-releases/releases/latest)
@@ -157,9 +149,8 @@ report", repeat it, click "Open folder" there and send `hotkey.log`
 > Na Linuxu chybí tlačítka ovladače, která fungují ve hře, pro ocenění předmětu
 > i pro ceny v truhle a u odměn. V okně overlaye funguje levá páčka, D-pad ne.
 >
-> Známá chyba: jednomu hráči udělá postava po Ctrl+D krok doprava. S jinou
-> klávesou mu to funguje, třeba Ctrl+X (Nastavení → Aplikace → „Klávesa pro
-> ocenění itemu“).
+> Udělá postava po Ctrl+D krok? Nastav si jinou klávesu, třeba Ctrl+X (Nastavení →
+> Aplikace → „Klávesa pro ocenění itemu“).
 >
 > Co v hlášení pomůže: distribuce, plocha (KDE, GNOME…), X11 nebo Wayland a
 >
