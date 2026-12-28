@@ -253,7 +253,7 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
   is set to Fullscreen, and, for the shopping list, the names of the builds in its
   planner and the one you pick. It asks Windows whether the game runs as
   administrator.
-- **On your PC:** settings, the window size, watched items, shopping lists and
+- **On your PC:** settings, the window's size and position, watched items, shopping lists and
   the history of your wealth (can be switched off and deleted) are in
   `%APPDATA%\com.exilebench.overlay`, downloaded trade data in
   `%LOCALAPPDATA%\com.exilebench.overlay`. Your trade account name, if you
@@ -292,7 +292,7 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 >   nastavení grafiky, aby tě upozornil, když je hra nastavená na Fullscreen,
 >   a kvůli nákupnímu seznamu názvy buildů v jejím plánovači a ten, který si
 >   vybereš. Windows se zeptá, jestli hra neběží jako správce.
-> - **V tvém počítači:** nastavení, velikost okna, sledované předměty, nákupní
+> - **V tvém počítači:** nastavení, velikost a pozice okna, sledované předměty, nákupní
 >   seznamy a historie jmění (dá se vypnout i smazat) jsou
 >   v `%APPDATA%\com.exilebench.overlay`, stažená data trade webu
 >   v `%LOCALAPPDATA%\com.exilebench.overlay`. Zůstává tam i jméno tvého účtu,
