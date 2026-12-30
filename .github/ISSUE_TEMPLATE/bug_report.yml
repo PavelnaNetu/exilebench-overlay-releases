@@ -28,7 +28,7 @@ body:
     attributes:
       label: Overlay version · Verze overlaye
       description: "Settings → App → About · Nastavení → Aplikace → O aplikaci"
-      placeholder: "0.4.0"
+      placeholder: "0.4.1"
     validations:
       required: true
   - type: dropdown
