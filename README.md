@@ -29,7 +29,7 @@ It can also
   best, and what to ask for it in whole orbs;
 - show prices of what is open in the game, all with one key or controller button
   you set in Settings → App → "Prices in the stash and at expedition rewards": a
-  **stash tab** with its total, the window of a **Ritual**, a **merchant** who offers
+  **stash tab** with its total (in plain tabs also uniques), the window of a **Ritual**, a **merchant** who offers
   uniques in a map (Guidance of the Peaks, Moment of Zen) and the **expedition
   rewards** ("Runeshape Combinations");
 - chart the **wealth** in your special stash tabs;
@@ -60,7 +60,7 @@ For **Windows** and **Linux**.
 > - ukázat ceny toho, co máš ve hře otevřené, vždy stejnou klávesou nebo
 >   tlačítkem ovladače, které si nastavíš v Nastavení → Aplikace → „Ceny
 >   v truhle a u odměn z expedice“:
->   **záložku truhly** i se součtem, okno **rituálu**, **obchodníka**, který
+>   **záložku truhly** i se součtem (v obyčejných záložkách i uniky), okno **rituálu**, **obchodníka**, který
 >   v mapě nabízí uniky (Guidance of the Peaks, Moment of Zen), a **odměny
 >   z expedice** („Runeshape Combinations“);
 > - kreslit graf **jmění** ve speciálních záložkách;
@@ -230,8 +230,8 @@ There is no account, no login, no usage statistics and no crash reporting.
 | It talks to · Spojuje se s | When · Kdy | What it sends · Co posílá |
 |---|---|---|
 | `www.pathofexile.com` (official trade site · oficiální trade web) | on a price check; at start and twice a day for the list of items and mods<br>*při ocenění; po startu a dvakrát denně kvůli seznamu předmětů a modů* | the search filters and the league<br>*filtry hledání a ligu* |
-| `web.poecdn.com` (the game's image server · server s obrázky hry) | when an icon is shown; once about 6 MB of item icons at the first reading of a stash tab, and once about 9 MB of pictures of uniques at the first Ritual or merchant<br>*když se zobrazí ikona; jednou asi 6 MB ikon předmětů při prvním čtení truhly a jednou asi 9 MB obrázků uniků u prvního rituálu nebo obchodníka* | nothing but the image address<br>*jen adresu obrázku* |
-| `exilebench.com` | at most once an hour each: Currency Exchange prices and, when you use them at a Ritual or a merchant, rough prices of uniques (from poe.ninja); when you open a timeless jewel, the data of the Timeless Jewel Calculator<br>*nejvýš jednou za hodinu: ceny z Currency Exchange a při použití u rituálu nebo obchodníka orientační ceny uniků (z poe.ninja); když otevřeš timeless jewel, data z Timeless Jewel Calculatoru* | nothing · *nic* |
+| `web.poecdn.com` (the game's image server · server s obrázky hry) | when an icon is shown; once about 6 MB of item icons at the first reading of a stash tab, and once about 9 MB of pictures of uniques at the first Ritual, merchant or plain stash tab with gear in it<br>*když se zobrazí ikona; jednou asi 6 MB ikon předmětů při prvním čtení truhly a jednou asi 9 MB obrázků uniků u prvního rituálu, obchodníka nebo obyčejné záložky truhly s vybavením* | nothing but the image address<br>*jen adresu obrázku* |
+| `exilebench.com` | at most once an hour each: Currency Exchange prices and, when you use them at a Ritual, a merchant, a plain stash tab with gear in it or in a shopping list, rough prices of uniques (from poe.ninja); when you open a timeless jewel, the data of the Timeless Jewel Calculator<br>*nejvýš jednou za hodinu: ceny z Currency Exchange a při použití u rituálu, obchodníka, obyčejné záložky truhly s vybavením nebo v nákupním seznamu orientační ceny uniků (z poe.ninja); když otevřeš timeless jewel, data z Timeless Jewel Calculatoru* | nothing · *nic* |
 | `github.com`, `raw.githubusercontent.com` | update check every hour, small shared lists<br>*kontrola nové verze každou hodinu, malé sdílené seznamy* | nothing · *nic* |
 
 Like any website, these servers see your IP address and the name and version of
