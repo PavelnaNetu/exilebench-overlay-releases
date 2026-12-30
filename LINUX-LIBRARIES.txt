@@ -255,7 +255,7 @@ THIRD-PARTY-LICENSES.txt.
 [ ] pixman 0.40.0-1ubuntu0.22.04.1
     MIT
     libpixman-1-0
-[ ] sqlite3 3.37.2-2ubuntu0.10
+[ ] sqlite3 3.37.2-2ubuntu0.13
     public domain
     libsqlite3-0
 [S] systemd 249.11-0ubuntu3.23

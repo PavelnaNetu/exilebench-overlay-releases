@@ -18,8 +18,11 @@ patch does not need an app update.
 
 It can also
 
-- turn a build (a Path of Building code or a `.build` file) into a **shopping
-  list** with prices;
+- show what a **timeless jewel** (Heroic Tragedy, Undying Hate) does in your
+  build: what it makes of your notables at each socket, and what other jewels
+  that do the same are offered for;
+- turn a build into a **shopping list** with prices: paste a Path of Building code
+  with Ctrl+V anywhere in the overlay, or pick a build from the game's planner;
 - **find an upgrade** for a rare or magic item you own: pick which mods should be
   better, and each listing says what you gain and what you lose;
 - show where **currency** and everything else on the Currency Exchange sells
@@ -45,8 +48,11 @@ For **Windows** and **Linux**.
 >
 > Umí také
 >
-> - udělat z buildu (kód z Path of Building nebo soubor `.build`) **nákupní
->   seznam** s cenami;
+> - ukázat, co **timeless jewel** (Heroic Tragedy, Undying Hate) udělá v tvém
+>   buildu: na co změní tvoje notables v každém socketu a za kolik se nabízejí
+>   jiné jewely, které umí totéž;
+> - udělat z buildu **nákupní seznam** s cenami: vlož kód z Path of Building přes
+>   Ctrl+V kdekoli v overlayi, nebo vyber build z plánovače ve hře;
 > - **najít upgrade** k tvému rare nebo magic předmětu: vybereš, které mody mají
 >   být lepší, a u každé nabídky vidíš, co získáš a co ztratíš;
 > - ukázat, kde se **currency** a všechno ostatní z Currency Exchange prodá
@@ -116,9 +122,9 @@ Proton). Not the game mode of Steam Deck. Your desktop may ask whether the
 program may control the keyboard: allow it, that is how it copies the item.
 GNOME shows a tray icon only with an extension; without it, start the program
 again to open its window. About 82 MB, because the part that draws the window
-(WebKitGTK) travels inside. With a controller: in the overlay's window the left
-stick works, the D-pad does not. The mute button of a DualSense or DualSense Edge
-needs the controller rules that come with Steam (package `steam-devices`).
+(WebKitGTK) travels inside. With a controller: the mute button of a DualSense or
+DualSense Edge needs the controller rules that come with Steam (package
+`steam-devices`).
 
 Does your character make a step on Ctrl+D? Set another key, e.g. Ctrl+X
 (Settings → App → "Key to price-check an item").
@@ -155,9 +161,8 @@ report", repeat it, click "Open folder" there and send `hotkey.log`
 > program ovládat klávesnici: povol to, tak kopíruje předmět. GNOME ukazuje
 > ikonu v liště jen s rozšířením; bez něj spusť program znovu a otevře se jeho
 > okno. Má asi 82 MB, protože si nese i část, která kreslí okno (WebKitGTK).
-> S ovladačem: v okně overlaye funguje levá páčka, D-pad ne. Tlačítko mute na
-> DualSense a DualSense Edge potřebuje pravidla pro ovladače, která jsou součástí
-> Steamu (balíček `steam-devices`).
+> S ovladačem: tlačítko mute na DualSense a DualSense Edge potřebuje pravidla pro
+> ovladače, která jsou součástí Steamu (balíček `steam-devices`).
 >
 > Udělá postava po Ctrl+D krok? Nastav si jinou klávesu, třeba Ctrl+X (Nastavení →
 > Aplikace → „Klávesa pro ocenění itemu“).
@@ -226,7 +231,7 @@ There is no account, no login, no usage statistics and no crash reporting.
 |---|---|---|
 | `www.pathofexile.com` (official trade site · oficiální trade web) | on a price check; at start and twice a day for the list of items and mods<br>*při ocenění; po startu a dvakrát denně kvůli seznamu předmětů a modů* | the search filters and the league<br>*filtry hledání a ligu* |
 | `web.poecdn.com` (the game's image server · server s obrázky hry) | when an icon is shown; once about 6 MB of item icons at the first reading of a stash tab, and once about 9 MB of pictures of uniques at the first Ritual or merchant<br>*když se zobrazí ikona; jednou asi 6 MB ikon předmětů při prvním čtení truhly a jednou asi 9 MB obrázků uniků u prvního rituálu nebo obchodníka* | nothing but the image address<br>*jen adresu obrázku* |
-| `exilebench.com` | at most once an hour each: Currency Exchange prices and, when you use them at a Ritual or a merchant, rough prices of uniques (from poe.ninja)<br>*nejvýš jednou za hodinu: ceny z Currency Exchange a při použití u rituálu nebo obchodníka orientační ceny uniků (z poe.ninja)* | nothing · *nic* |
+| `exilebench.com` | at most once an hour each: Currency Exchange prices and, when you use them at a Ritual or a merchant, rough prices of uniques (from poe.ninja); when you open a timeless jewel, the data of the Timeless Jewel Calculator<br>*nejvýš jednou za hodinu: ceny z Currency Exchange a při použití u rituálu nebo obchodníka orientační ceny uniků (z poe.ninja); když otevřeš timeless jewel, data z Timeless Jewel Calculatoru* | nothing · *nic* |
 | `github.com`, `raw.githubusercontent.com` | update check every hour, small shared lists<br>*kontrola nové verze každou hodinu, malé sdílené seznamy* | nothing · *nic* |
 
 Like any website, these servers see your IP address and the name and version of
@@ -236,7 +241,9 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 - **Keyboard:** it reacts only to the keys you set, and only while the game or
   the overlay is in front. It does not record what you type.
 - **Clipboard:** Ctrl+D presses Ctrl+C in the game once and reads the copied
-  item. Text that is not an item is ignored. The keys you set for chat commands
+  item. With no item under the mouse, and when you open the overlay with its own
+  key, it looks once whether you have copied a Path of Building code. Any other
+  text is ignored. The keys you set for chat commands
   and stash search, and "Find in the tab", paste their text into the game and
   give your clipboard back.
 - **Controller:** while the overlay's window is in front, it can be controlled
@@ -250,10 +257,10 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
   controller input, only to hide them again; none of it is recorded.
 - **Game:** it does not read the game's memory and changes nothing in the game.
   From its files it reads only the graphics settings, to tell you when the game
-  is set to Fullscreen, and, for the shopping list, the names of the builds in its
-  planner and the one you pick. It asks Windows whether the game runs as
+  is set to Fullscreen, and, for the shopping list and "My build" of a timeless
+  jewel, the builds in its planner. It asks Windows whether the game runs as
   administrator.
-- **On your PC:** settings, the window's size and position, watched items, shopping lists and
+- **On your PC:** settings, the window's size and position, watched items, builds, shopping lists and
   the history of your wealth (can be switched off and deleted) are in
   `%APPDATA%\com.exilebench.overlay`, downloaded trade data in
   `%LOCALAPPDATA%\com.exilebench.overlay`. Your trade account name, if you
@@ -275,7 +282,9 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 > - **Klávesnice:** reaguje jen na klávesy, které nastavíš, a jen když je
 >   v popředí hra nebo overlay. Nezaznamenává, co píšeš.
 > - **Schránka:** Ctrl+D stiskne ve hře jednou Ctrl+C a přečte zkopírovaný
->   předmět. Text, který není předmět, ignoruje. Klávesy, které si nastavíš pro
+>   předmět. Když pod myší žádný není, a při otevření overlaye jeho vlastní
+>   klávesou, se jednou podívá, jestli nemáš zkopírovaný kód z Path of Building.
+>   Jiný text ignoruje. Klávesy, které si nastavíš pro
 >   chatové příkazy a hledání ve stashi, a tlačítko „Najít v záložce“ vloží svůj
 >   text do hry a schránku ti vrátí.
 > - **Ovladač:** když je v popředí okno overlaye, jde ovládat ovladačem (dá se
@@ -290,10 +299,10 @@ Windows, or on Linux by WebKitGTK inside the AppImage.
 >   jen aby je zase schoval; nic z toho se nezaznamenává.
 > - **Hra:** nečte paměť hry a nic ve hře nemění. Z jejích souborů čte jen
 >   nastavení grafiky, aby tě upozornil, když je hra nastavená na Fullscreen,
->   a kvůli nákupnímu seznamu názvy buildů v jejím plánovači a ten, který si
->   vybereš. Windows se zeptá, jestli hra neběží jako správce.
-> - **V tvém počítači:** nastavení, velikost a pozice okna, sledované předměty, nákupní
->   seznamy a historie jmění (dá se vypnout i smazat) jsou
+>   a kvůli nákupnímu seznamu a „Mému buildu“ u timeless jewelu buildy v jejím
+>   plánovači. Windows se zeptá, jestli hra neběží jako správce.
+> - **V tvém počítači:** nastavení, velikost a pozice okna, sledované předměty, buildy,
+>   nákupní seznamy a historie jmění (dá se vypnout i smazat) jsou
 >   v `%APPDATA%\com.exilebench.overlay`, stažená data trade webu
 >   v `%LOCALAPPDATA%\com.exilebench.overlay`. Zůstává tam i jméno tvého účtu,
 >   pokud ho zadáš kvůli označení vlastních nabídek. Na Linuxu jsou ty složky
